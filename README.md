@@ -20,6 +20,7 @@ N = número total de encuestados.
 ├── CLAUDE.md                  # Reglas para Claude Code (leer antes de tocar código)
 ├── README.md
 ├── Makefile
+├── Readme.txt                 # Readme de la entrega
 ├── docs/
 │   ├── Enunciado_miniproyecto.pdf
 │   ├── 01-enunciado.md        # Resumen del enunciado, erratas y entregables
@@ -28,6 +29,7 @@ N = número total de encuestados.
 │   ├── 04-pruebas-y-benchmarks.md
 │   ├── 05-informe-esqueleto.md
 │   ├── 06-guion-video.md
+│   ├── decisiones-adicionales.md
 │   └── guia-sustentacion.md   # Trazas y preguntas para preparar el video
 ├── src/
 │   ├── comun/                 # Modelo, comparadores, lector, formateo, temporizador
@@ -42,7 +44,11 @@ N = número total de encuestados.
 │   ├── benchmark.py           # Mide tiempos y escribe resultados/*.csv
 │   ├── graficar.py            # Gráficas para el informe
 │   ├── comparar.sh            # Prueba cruzada sol1 vs. sol2
-│   └── empaquetar.sh          # Arma el .zip de entrega
+│   ├── referencia.py          # Implementación de referencia para las pruebas
+│   ├── lint.sh                # Verifica las reglas del proyecto
+│   ├── contar_comparaciones.cpp # Cuenta comparaciones (make contar)
+│   ├── informe_pdf.py         # Genera informe/informe.pdf
+│   └── empaquetar.sh          # Arma y verifica el .zip de entrega
 ├── resultados/                # CSV y gráficas de los benchmarks
 └── informe/                   # Fuente del informe y PDF final
 ```
