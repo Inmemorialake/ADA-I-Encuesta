@@ -28,8 +28,7 @@ N = número total de encuestados.
 │   ├── 04-pruebas-y-benchmarks.md
 │   ├── 05-informe-esqueleto.md
 │   ├── 06-guion-video.md
-│   ├── decisiones-adicionales.md
-│   └── guia-sustentacion.md   # Trazas y preguntas para preparar el video
+│   └── decisiones-adicionales.md
 ├── src/
 │   ├── comun/                 # Modelo, comparadores, lector, formateo, temporizador
 │   ├── sol1_listas/           # Solución 1

@@ -405,7 +405,7 @@ N no queda idéntico porque depende de tamaños aleatorios; por eso se compara t
 3. Para que una solución sea O(N log N), **todas** sus partes deben serlo. Cambiar solo el ordenamiento de la solución 1 la dejaría en O(N²) por las búsquedas.
 4. La complejidad asintótica no lo explica todo. El peor caso teórico del insertion sort tardó menos que el caso aleatorio por la localidad en memoria, aunque hizo el doble de comparaciones.
 5. Definir órdenes totales simplificó el proyecto: hizo que la salida fuera única y permitió comparar las soluciones byte a byte.
-6. *(Pendiente, Gerardo: qué aprendiste, qué fue lo más difícil y qué harías distinto.)*
+6. *(Pendiente: qué aprendí, qué fue lo más difícil y qué haría distinto.)*
 
 ## Referencias
 

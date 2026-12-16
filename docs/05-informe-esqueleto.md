@@ -44,7 +44,7 @@
 - **7.4 Efectos secundarios:** E3 (y E2/E4 si se corrieron); desglose carga / orden / consultas; localidad de caché (arreglo contiguo vs. nodos dispersos).
 
 ## 8. Conclusiones
-Las escribes tú: lo técnico (qué confirmaron los datos) y lo personal (qué aprendiste).
+Lo técnico (qué confirmaron los datos) y lo personal (qué aprendí).
 
 ## Referencias
 - Cormen, Leiserson, Rivest y Stein, *Introduction to Algorithms* (heapsort, insertion sort, búsqueda binaria, análisis amortizado).

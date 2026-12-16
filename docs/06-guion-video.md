@@ -1,6 +1,6 @@
 # 07 — Guion del video (≤ 15 min)
 
-Objetivo: **12–13 minutos**, para tener margen. El video es individual, así que lo presentas tú solo. Puedes grabar pantalla con cámara en una esquina (OBS sirve).
+Objetivo: **12–13 minutos**, para tener margen. El video es individual. Se graba la pantalla, con la cámara en una esquina (OBS sirve).
 
 | # | Tiempo | Bloque | Contenido | Qué se muestra |
 |---|---|---|---|---|
