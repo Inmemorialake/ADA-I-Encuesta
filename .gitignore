@@ -1,0 +1,8 @@
+bin/
+build/
+tests/generados/
+__pycache__/
+*.o
+*.zip
+.vscode/
+.idea/

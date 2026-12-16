@@ -1,0 +1,20 @@
+[8.25] Tema 1:
+    [9.50] Pregunta 1.1: (2, 10)
+    [7.00] Pregunta 1.2: (6, 12, 1, 9)
+[3.67] Tema 2:
+    [7.00] Pregunta 2.1: (8, 7, 11)
+    [0.33] Pregunta 2.2: (4, 3, 5)
+Lista de encuestados:
+{4, 3, 6, 9, 5, 2, 12, 8, 10, 7, 11, 1}
+
+Resultados:
+Pregunta con mayor promedio de opiniones: [9.50] Pregunta 1.1
+Pregunta con menor promedio de opiniones: [0.33] Pregunta 2.2
+Pregunta con mayor promedio de experticia: [8.67] Pregunta 2.2
+Pregunta con menor promedio de experticia: [2.33] Pregunta 2.1
+Encuestado con mayor experticia: {id: 4, Nombre: Juan López, Experticia: 10, Opinión: 1}
+Encuestado con menor experticia: {id: 1, Nombre: Sofía García, Experticia: 1, Opinión: 6}
+Encuestado con menor opinión: {id: 5, Nombre: Martina Martínez, Experticia: 7, Opinión: 0}
+Encuestado con mayor opinión: {id: 2, Nombre: Alejandro Torres, Experticia: 7, Opinión: 10}
+Promedio de experticia: 5.33
+Promedio de opinión: 5.75
