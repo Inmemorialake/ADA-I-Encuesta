@@ -9,6 +9,8 @@
 #include "sol2_arreglos/arreglo.h"
 #include "comun/lector.h"
 
+static const int MAX_INSERCION = 50000;  // con más, el insertion sort tardaría minutos
+
 struct Carga { Lista lista; Arreglo arreglo; };
 
 static long long comparaciones = 0;
@@ -42,8 +44,10 @@ int main(int argc, char** argv) {
     Carga c;
     leer_encuesta(argv[1], &M, &c);
     double t0 = ahora_ms();
-    lista_ordenar_insercion(&c.lista, cmp_contador);
-    reportar("insertion sort", ahora_ms() - t0);
+    if (c.lista.tam <= MAX_INSERCION) {
+        lista_ordenar_insercion(&c.lista, cmp_contador);
+        reportar("insertion sort", ahora_ms() - t0);
+    }
     t0 = ahora_ms();
     arreglo_heapsort(&c.arreglo, cmp_contador);
     reportar("heapsort", ahora_ms() - t0);

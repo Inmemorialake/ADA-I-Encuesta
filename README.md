@@ -34,6 +34,7 @@ N = número total de encuestados.
 ├── tests/
 │   ├── casos/                 # Entradas (.txt)
 │   ├── esperados/             # Salidas esperadas (.out)
+│   ├── unit/                  # Pruebas de comparadores y estructuras
 │   └── run_tests.sh
 ├── tools/
 │   ├── generar.py             # Generador de instancias

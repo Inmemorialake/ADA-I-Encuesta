@@ -1,5 +1,7 @@
 # 04 — Pruebas y benchmarks
 
+Los cambios hechos durante la implementación están en `decisiones-adicionales.md`.
+
 ## 1. Pruebas de corrección
 
 | Caso | Propósito |
@@ -10,11 +12,14 @@
 | `03_empates_temas` | Temas con igual promedio de promedios (prueba la comparación con EPS) |
 | `04_ids_no_consecutivos` | Ids dispersos y desordenados, por ejemplo 9001, 17, 450 |
 | `05_extremos` | Todo en 0, todo en 10, n_q = Nmin y n_q = Nmax |
+| `06_formato_windows` | Finales de línea de Windows y sin salto de línea al final |
 | `err_*.txt` | Un archivo por cada validación de 02 §6; se espera código de salida 2 |
 
 Las salidas esperadas de los casos 01 a 05 se calculan a partir de la especificación, antes de correr el código.
 
-**Prueba cruzada:** `tools/comparar.sh` genera unas 200 instancias aleatorias pequeñas con semillas distintas y verifica que `sol1` y `sol2` produzcan exactamente la misma salida. Como las soluciones son independientes, es muy improbable que fallen igual.
+**Prueba cruzada:** `tools/comparar.sh` genera unas 200 instancias aleatorias pequeñas con semillas distintas y verifica que `sol1` y `sol2` produzcan exactamente la misma salida. También las compara con `tools/referencia.py`, una implementación aparte, para detectar errores en el código que las dos comparten.
+
+**Pruebas unitarias** (`tests/unit/`): los comparadores, nivel por nivel, y las operaciones de la lista y del arreglo con n de 0 a 100.
 
 `make test` corre todo lo anterior.
 

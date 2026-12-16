@@ -288,8 +288,10 @@ Las soluciones solo comparten el modelo de datos, los comparadores, el lector y 
 | `03_empates_temas` | Cuatro temas con promedio 1/2 y la tolerancia de 10⁻⁹ |
 | `04_ids_no_consecutivos` | Ids dispersos y desordenados |
 | `05_extremos` | Valores 0 y 10, preguntas con n = Nmin y n = Nmax |
+| `06_formato_windows` | Finales de línea de Windows y archivo sin salto de línea final |
 | 20 archivos `err_*` | Cada validación: código de salida 2 y el mensaje correcto |
 | Comparadores | Cada nivel de desempate por separado |
+| Estructuras | Ordenamientos y búsquedas de la lista y del arreglo con n de 0 a 100 |
 | Prueba cruzada | 200 instancias aleatorias: las dos soluciones y una implementación de referencia en Python deben producir la misma salida byte a byte |
 
 Las salidas esperadas de los casos 01 a 05 se calcularon a partir de la especificación, antes de ejecutar el código; los cálculos están como comentarios en cada archivo. Las de los casos 10 a 13 las produjo la implementación de referencia en Python, que es independiente de las dos soluciones.
@@ -341,13 +343,13 @@ Las instancias grandes no se incluyen por su tamaño. `tools/benchmark.py` las v
 
 En escala log-log, un tiempo proporcional a N² es una recta de pendiente 2. La pendiente medida es **2,23** en toda la serie y **2,08** si solo se toman los N menores que 10 000.
 
-La razón t/N² lo muestra mejor: es casi constante (4,7 a 5,1 ns) hasta N ≈ 5 000 y luego sube hasta 10,5 ns en N ≈ 30 000. El número de operaciones sí es cuadrático: en la instancia de N = 20 031, el ordenamiento global hace 100,9 millones de comparaciones y la teoría predice N²/4 = 100,3 millones. Lo que cambia es **cuánto cuesta cada operación**, y la explicación más probable es la memoria caché. Cada encuestado ocupa alrededor de 100 bytes entre su registro, su nombre y su nodo, así que con N ≈ 10 000 los datos llegan a cerca de 1 MB y empiezan a no caber en la caché L2 de 1,25 MB. Desde ahí, seguir un puntero cuesta más.
+La razón t/N² lo muestra mejor: es casi constante (4,7 a 5,1 ns) hasta N ≈ 5 000 y luego sube hasta 10,5 ns en N ≈ 30 000. El número de operaciones sí es cuadrático: en la instancia de N = 20 031, el ordenamiento global hace 100,9 millones de comparaciones y la teoría predice N²/4 = 100,3 millones. Lo que cambia es **cuánto cuesta cada operación**, y la explicación más probable es la memoria caché. Cada encuestado ocupa unos 110 bytes entre su registro, su nombre y su nodo, así que con N ≈ 10 000 los datos llegan a cerca de 1,1 MB y empiezan a no caber en la caché L2 de 1,25 MB. Desde ahí, seguir un puntero cuesta más: cada comparación del ordenamiento global pasa de 5,7 ns con N ≈ 1 000 a 18,1 ns con N ≈ 20 000.
 
 ### 7.2 Teórico vs. real, solución 2
 
 Como N log N crece un poco más que N, no se espera una pendiente de 1 exacto: el modelo N log₂ N, evaluado en los mismos puntos, da 1,10. La pendiente medida es **1,21** en toda la serie y **1,11** para N hasta ≈ 100 000.
 
-La razón t/(N log₂ N) se mantiene entre 79 y 96 ns hasta N ≈ 100 000 y sube a 200 ns en N ≈ 1 millón. El patrón es el mismo, pero más tarde, y coincide con el siguiente nivel de caché: con 100 000 encuestados los datos rondan los 10 MB, cerca de los 12 MB de la L3. Desde ahí hay que ir a la memoria principal. El heapsort lo sufre porque salta entre posiciones lejanas del arreglo (de i a 2i + 1) y porque cada comparación sigue un puntero.
+La razón t/(N log₂ N) se mantiene entre 79 y 96 ns hasta N ≈ 100 000 y sube a 200 ns en N ≈ 1 millón. El patrón es el mismo, pero más tarde, y coincide con el siguiente nivel de caché: con 100 000 encuestados los datos rondan los 10 MB, cerca de los 12 MB de la L3. Desde ahí hay que ir a la memoria principal. El conteo de comparaciones lo respalda: el heapsort de la lista global hace entre 1,69 y 1,85 veces N log₂ N comparaciones en todo el rango, de mil a un millón de encuestados, pero cada una pasa de unos 12 ns a 36 ns. El heapsort sufre la falta de caché porque salta entre posiciones lejanas del arreglo (de i a 2i + 1) y porque cada comparación sigue un puntero.
 
 En ambas soluciones, entonces, la complejidad teórica se confirma mientras los datos caben en caché, y el aumento posterior se debe a la constante, no al número de operaciones.
 
@@ -373,15 +375,15 @@ En la solución 1 el tiempo se reparte entre la carga (las búsquedas lineales) 
 
 ![Solución 1 según el orden de entrada](../resultados/figuras/e3_orden_entrada.png)
 
-El mejor caso se cumple con claridad: si el registro viene en orden inverso, la fase de orden baja de 1,9 s a 1,8 ms. El tiempo total no baja tanto porque la carga sigue siendo cuadrática. La solución 2 casi no cambia, como se espera del heapsort.
+El mejor caso se cumple con claridad: si el registro viene en orden inverso, la fase de orden baja de 1,9 s a 1,8 ms. El tiempo total no baja tanto porque la carga sigue siendo cuadrática. La carga hace el mismo trabajo en los tres casos; sus diferencias (de 1,5 a 2,0 s) son variación entre corridas. La solución 2 casi no cambia, como se espera del heapsort.
 
 El resultado inesperado es que el **peor caso teórico tarda menos que el aleatorio**. Para entenderlo conté las comparaciones del ordenamiento global (`make contar`):
 
 | Orden | Comparaciones | Teoría | Tiempo (ms) | ns por comparación |
 |---|---|---|---|---|
-| Aleatorio | 100 885 700 | N²/4 = 100 310 240 | 1 848,0 | 18,3 |
-| Ya ordenado (peor caso teórico) | 200 610 465 | N(N−1)/2 = 200 610 465 | 834,3 | 4,2 |
-| Orden inverso (mejor caso) | 20 030 | N−1 = 20 030 | 0,2 | 8,5 |
+| Aleatorio | 100 885 700 | N²/4 = 100 310 240 | 1 824,1 | 18,1 |
+| Ya ordenado (peor caso teórico) | 200 610 465 | N(N−1)/2 = 200 610 465 | 819,5 | 4,1 |
+| Orden inverso (mejor caso) | 20 030 | N−1 = 20 030 | 0,2 | 8,6 |
 
 La teoría acierta en las operaciones: el peor caso hace el doble de comparaciones que el aleatorio. Pero si el registro ya está ordenado, los nodos de la lista quedan en el mismo orden en que se reservaron en memoria. El recorrido es entonces secuencial y el procesador puede anticipar las lecturas. Con datos aleatorios, cada nodo siguiente está en cualquier parte y cada comparación cuesta unas 4 veces más. La notación asintótica cuenta operaciones; el reloj también mide dónde están los datos.
 
@@ -389,12 +391,12 @@ La teoría acierta en las operaciones: el peor caso hace el doble de comparacion
 
 | Nmax (M = 10) | N | t/N² (ns) | | M (Nmax = 50) | N | t/N² (ns) |
 |---|---|---|---|---|---|---|
-| 10 | 20 147 | 8,99 |  | 2 | 19 988 | 11,34 |
-| 100 | 19 678 | 9,30 |  | 10 | 20 031 | 9,38 |
-| 1 000 | 17 287 | 8,93 |  | 100 | 19 208 | 9,33 |
-| 5 000 | 19 251 | 8,53 |  | 1 000 | 27 590 | 10,11 |
+| 10 | 20 147 | 8,99 | | 2 | 19 988 | 8,38 |
+| 100 | 19 678 | 9,30 | | 10 | 20 031 | 8,36 |
+| 1 000 | 17 287 | 8,93 | | 100 | 19 208 | 8,30 |
+| 5 000 | 19 251 | 8,53 | | 1 000 | 27 590 | 10,00 |
 
-N no queda idéntico porque depende de tamaños aleatorios; por eso se compara t/N². Las diferencias no siguen una tendencia con Nmax ni con M, y son parecidas al ruido de la medición: la misma instancia (N = 20 031) dio 3,39 s en E3 y 3,76 s en E4, un 11 % de diferencia. Es lo esperado, porque las búsquedas de la carga y la lista global pesan más que los ordenamientos dentro de preguntas y temas.
+N no queda idéntico porque depende de tamaños aleatorios; por eso se compara t/N². Ni Nmax ni M producen una tendencia. El valor más alto, con M = 1 000, se explica por su N mayor: con 27 590 encuestados cae entre los 8,37 ns de N = 20 031 y los 10,46 ns de N = 30 139 de E1. Es lo esperado: las búsquedas de la carga y la lista global pesan mucho más que los ordenamientos dentro de preguntas y temas.
 
 ## 8. Conclusiones
 

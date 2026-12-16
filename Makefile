@@ -19,7 +19,8 @@ sol2: bin/sol2
 
 bin/sol1: $(call obj,$(COMUN) $(SOL1))
 bin/sol2: $(call obj,$(COMUN) $(SOL2))
-$(BINS_UNIT): bin/%: build/tests/unit/%.o $(call obj,$(COMUN))
+ESTRUCTURAS := build/src/sol1_listas/lista.o build/src/sol2_arreglos/arreglo.o
+$(BINS_UNIT): bin/%: build/tests/unit/%.o $(call obj,$(COMUN)) $(ESTRUCTURAS)
 
 $(BINS) $(BINS_UNIT):
 	@mkdir -p $(@D)
@@ -40,7 +41,7 @@ lint:
 
 # Herramienta para el análisis del informe; no hace parte de las soluciones.
 contar: bin/contar
-bin/contar: tools/contar_comparaciones.cpp $(call obj,$(COMUN)) build/src/sol1_listas/lista.o build/src/sol2_arreglos/arreglo.o
+bin/contar: tools/contar_comparaciones.cpp $(call obj,$(COMUN)) $(ESTRUCTURAS)
 	@mkdir -p $(@D)
 	$(CXX) $(CXXFLAGS) -o $@ $^
 

@@ -1,5 +1,7 @@
 # 03 — Diseño de las soluciones
 
+Los cambios hechos durante la implementación están en `decisiones-adicionales.md`.
+
 **Notación:**
 - N: total de encuestados.
 - K: número de temas.

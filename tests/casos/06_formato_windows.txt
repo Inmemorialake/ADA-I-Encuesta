@@ -1,0 +1,14 @@
+# Propósito: el caso 04 con finales de línea de Windows y sin salto de línea al final.
+# La salida esperada es la misma del caso 04.
+2 1 2 3
+5
+
+9001|Zoe Ñáñez|4|8
+17|José Peña|10|3
+450|Inés Ibáñez|0|8
+1000000|Óscar Güiza|10|3
+33|María del Mar Ruiz|4|10
+TEMA|Movilidad
+1000000 33 17
+TEMA|Educación superior
+450 9001

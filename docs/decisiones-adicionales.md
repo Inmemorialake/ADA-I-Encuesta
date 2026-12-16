@@ -32,8 +32,9 @@ Otra limitación: la solución 2 reserva el registro con la capacidad N de la ca
 14. **Condiciones de medición.** El proceso se fija a un núcleo (la CPU es híbrida, con núcleos rápidos y lentos) y se calienta 100 ms antes de cada ejecución. Sin eso, las ejecuciones de pocos milisegundos salían a más del doble porque la CPU arrancaba a baja frecuencia.
 15. **Columna `orden` en los CSV**, además de las que pide `04` §3, para distinguir las variantes de E3.
 16. **La mediana se calcula por columna.** Por eso `total_ms` puede no ser exactamente la suma de las medianas de las tres fases.
-17. **`tools/contar_comparaciones.cpp`** (`make contar`) cuenta las comparaciones de cada ordenamiento. Se agregó para explicar con datos un resultado inesperado de E3: el peor caso teórico tarda menos que el aleatorio.
+17. **`tools/contar_comparaciones.cpp`** (`make contar`) cuenta las comparaciones de cada ordenamiento. Se agregó para explicar con datos un resultado inesperado de E3: el peor caso teórico tarda menos que el aleatorio. Con más de 50 000 encuestados solo mide el heapsort.
+18. **E4 se midió de nuevo.** La primera corrida dio un tiempo 20 % más alto con M = 2 que no se repitió en dos corridas posteriores; se reporta la última.
 
 ## Informe
 
-18. **PDF sin pandoc.** Esta máquina no tiene `pandoc`, así que `tools/informe_pdf.py` genera el PDF con el paquete `markdown` de Python y Chrome. El comando equivalente de pandoc está en el `Readme.txt`.
+19. **PDF sin pandoc.** Esta máquina no tiene `pandoc`, así que `tools/informe_pdf.py` genera el PDF con el paquete `markdown` de Python y Chrome. El comando equivalente de pandoc está en el `Readme.txt`.

@@ -1,7 +1,13 @@
-orden,algoritmo,comparaciones,ms,ns_por_comparacion
-aleatorio,insertion sort,100885700,1847.970,18.32
-aleatorio,heapsort,511726,6.883,13.45
-asc,insertion sort,200610465,834.335,4.16
-asc,heapsort,529992,3.635,6.86
-desc,insertion sort,20030,0.171,8.54
-desc,heapsort,494322,3.858,7.80
+N,orden,algoritmo,comparaciones,ms,ns_por_comparacion
+20031,aleatorio,insertion sort,100885700,1824.073,18.08
+20031,aleatorio,heapsort,511726,6.402,12.51
+20031,asc,insertion sort,200610465,819.519,4.09
+20031,asc,heapsort,529992,3.386,6.39
+20031,desc,insertion sort,20030,0.173,8.64
+20031,desc,heapsort,494322,3.601,7.28
+1034,aleatorio,insertion sort,262113,1.504,5.74
+1034,aleatorio,heapsort,17464,0.207,11.85
+9724,aleatorio,insertion sort,23761867,248.030,10.44
+9724,aleatorio,heapsort,227919,2.917,12.80
+101971,aleatorio,heapsort,3084763,50.291,16.30
+998851,aleatorio,heapsort,36747635,1319.860,35.92

@@ -164,7 +164,7 @@ Al sumar una constante c, habría n/c copias de tamaño creciente: Θ(n²) en to
 Hay casos con el resultado calculado a partir de la especificación antes de correr el código. Además, 200 instancias aleatorias se comparan entre las dos soluciones y una tercera implementación en Python con fracciones exactas.
 
 **11. La pendiente te dio 2,23 y no 2. ¿La teoría falló?**
-No. Las comparaciones son casi exactamente N²/4: 100,9 millones contra 100,3 de la teoría. Lo que sube es el costo de cada una. Hasta N ≈ 10 000, cuando los datos caben en la caché L2, la pendiente es 2,08.
+No. Las comparaciones son casi exactamente N²/4: 100,9 millones contra 100,3 de la teoría. Lo que sube es el costo de cada una. Por ejemplo, de 5,7 ns con N ≈ 1 000 a 18 ns con N ≈ 20 000. Hasta N ≈ 10 000, cuando los datos caben en la caché L2, la pendiente es 2,08.
 
 **12. ¿Por qué el peor caso teórico tardó menos que el caso aleatorio?**
 Hizo el doble de comparaciones, pero cada una costó unas 4 veces menos. Con el registro ya ordenado, los nodos están seguidos en memoria y el procesador anticipa las lecturas; con datos aleatorios, el recorrido salta por toda la memoria.

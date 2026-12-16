@@ -123,10 +123,12 @@ tests/
   run_tests.sh               ejecuta los casos de prueba
   casos/00_enunciado.txt     ejemplo del enunciado
   casos/01_* a 05_*          casos con el cálculo explicado en comentarios
+  casos/06_*                 archivo con finales de línea de Windows
   casos/10_* a 13_*          cuatro instancias de distintos tamaños y parámetros
   casos/err_*                entradas inválidas, una por validación
   esperados/*.out            salida esperada de cada caso
   unit/test_comparadores.cpp prueba de los comparadores
+  unit/test_estructuras.cpp  prueba de la lista enlazada y del arreglo dinámico
 
 tools/
   generar.py                 generador de instancias aleatorias

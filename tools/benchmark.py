@@ -107,10 +107,15 @@ def instancias_de_prueba():
 def comparaciones():
     """Comparaciones y tiempo del ordenamiento global → resultados/comparaciones.csv."""
     subprocess.run(["make", "-s", "-C", RAIZ, "contar"], check=True)
+    # Los tres órdenes con N ≈ 20 000 y, para ver cómo crecen, otros N en orden aleatorio.
+    instancias = [(20000, o) for o in ("aleatorio", "asc", "desc")]
+    instancias += [(n, "aleatorio") for n in (1000, 10000, 100000, 1000000)]
     with open(os.path.join(RESULTADOS, "comparaciones.csv"), "w", encoding="utf-8") as f:
-        f.write("orden,algoritmo,comparaciones,ms,ns_por_comparacion\n")
-        for orden in ("aleatorio", "asc", "desc"):
-            inst = generar(20000, orden=orden)
+        f.write("N,orden,algoritmo,comparaciones,ms,ns_por_comparacion\n")
+        for n_objetivo, orden in instancias:
+            inst = generar(n_objetivo, orden=orden)
+            with open(inst["ruta"], encoding="utf-8") as g:
+                n = int(g.readlines()[2])
             tiempos, conteos = {}, {}
             for _ in range(REPETICIONES):
                 calentar()
@@ -121,7 +126,7 @@ def comparaciones():
                     conteos[alg] = int(cuenta)  # es determinista: igual en todas las repeticiones
             for alg, ms in tiempos.items():
                 mediana = statistics.median(ms)
-                linea = f"{orden},{alg},{conteos[alg]},{mediana:.3f},{mediana * 1e6 / conteos[alg]:.2f}"
+                linea = f"{n},{orden},{alg},{conteos[alg]},{mediana:.3f},{mediana * 1e6 / conteos[alg]:.2f}"
                 print(linea, flush=True)
                 f.write(linea + "\n")
             os.remove(inst["ruta"])
