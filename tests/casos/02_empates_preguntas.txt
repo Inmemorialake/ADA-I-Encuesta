@@ -1,0 +1,33 @@
+# Propósito: desempates entre preguntas (prom_op, prom_exp, n desc, etiqueta asc).
+# Las cinco preguntas tienen prom_op = 5.00, así que nunca decide el primer criterio.
+#
+# Cálculo a mano:
+#   1.1 = {1,2}:      op 6+4 = 10/2 = 5    exp 3+5 = 8/2 = 4     n=2   (1, 2)
+#   1.2 = {3,4,5,6}:  op 20/4 = 5          exp 16/4 = 4          n=4   (3, 4, 5, 6)
+#   1.3 = {7,8}:      op 10/2 = 5          exp 2+6 = 8/2 = 4     n=2   op igual, exp 6>2: (8, 7)
+#   1.4 = {9}:        op 5/1 = 5           exp 9/1 = 9           n=1   (9)
+#   1.5 = {10,11,12}: op 10+0+5 = 15/3 = 5 exp 3/3 = 1           n=3   (10, 12, 11)
+#   Orden: 1.4 (exp 9); con exp 4: 1.2 (n=4), luego 1.1 y 1.3 (n=2, decide la etiqueta); 1.5 (exp 1).
+#   Las mismas reglas valen para las consultas: mayor op = 1.4 y menor op = 1.5.
+#   Global: 9(9), 8(6), 2(5), exp 4: 6,5,4,3, 1(3), 7(2), exp 1: 12,11,10
+#   Prom. experticia = (8+16+8+9+3)/12 = 44/12 = 3.667 -> 3.67   Prom. opinión = 60/12 = 5.00
+1 5 1 4
+12
+1|Ana Mora|3|6
+2|Beto Ríos|5|4
+3|Carla Paz|4|5
+4|Diego Luna|4|5
+5|Elena Cruz|4|5
+6|Fabio Gil|4|5
+7|Gina Soto|2|5
+8|Hugo Vela|6|5
+9|Iris Roa|9|5
+10|Jairo Paz|1|10
+11|Karen Gil|1|0
+12|Luis Mora|1|5
+TEMA|Empates entre preguntas
+1 2
+6 5 4 3
+7 8
+9
+10 11 12

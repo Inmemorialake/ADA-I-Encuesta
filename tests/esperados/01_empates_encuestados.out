@@ -1,0 +1,17 @@
+[5.75] Empates internos:
+    [7.50] Pregunta 1.1: (4, 3, 1, 2)
+    [4.00] Pregunta 1.2: (5, 6, 7)
+Lista de encuestados:
+{3, 4, 2, 1, 7, 6, 5}
+
+Resultados:
+Pregunta con mayor promedio de opiniones: [7.50] Pregunta 1.1
+Pregunta con menor promedio de opiniones: [4.00] Pregunta 1.2
+Pregunta con mayor promedio de experticia: [5.75] Pregunta 1.1
+Pregunta con menor promedio de experticia: [3.00] Pregunta 1.2
+Encuestado con mayor experticia: {id: 3, Nombre: Carla Paz, Experticia: 8, Opinión: 7}
+Encuestado con menor experticia: {id: 5, Nombre: Elena Cruz, Experticia: 3, Opinión: 4}
+Encuestado con menor opinión: {id: 7, Nombre: Gina Soto, Experticia: 3, Opinión: 4}
+Encuestado con mayor opinión: {id: 4, Nombre: Diego Luna, Experticia: 5, Opinión: 9}
+Promedio de experticia: 4.57
+Promedio de opinión: 6.00

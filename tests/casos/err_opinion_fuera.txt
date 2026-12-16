@@ -1,0 +1,16 @@
+# opinión -1
+# ESPERA: la opinión debe estar en [0, 10]
+2 2 1 2
+6
+1|Ana|5|5
+2|Beto|6|4
+3|Carla|7|3
+4|Diego|8|2
+5|Elena|9|1
+6|Fabio|10|-1
+TEMA|Uno
+1 2
+3
+TEMA|Dos
+4 5
+6

@@ -1,0 +1,22 @@
+# Propósito: ids dispersos y desordenados, M = 1 y temas que cambian de lugar al ordenar.
+#
+# Cálculo a mano:
+#   1.1 = {1000000,33,17}: op 3+10+3 = 16/3 = 5.333   exp 10+4+10 = 24/3 = 8
+#         33 (op 10); con op 3 y exp 10 empatan 17 y 1000000, va el id menor: (33, 17, 1000000)
+#   2.1 = {450,9001}: op 8+8 = 16/2 = 8   exp 0+4 = 4/2 = 2   exp 4>0: (9001, 450)
+#   Temas (M = 1, el promedio del tema es el de su pregunta): tema 2 [8.00], tema 1 [5.33]
+#   Global: exp 10: 1000000,17 | exp 4: 9001,33 | exp 0: 450
+#   Menor opinión (3): 17 y 1000000 empatan en exp 10, el último es el de mayor id: 1000000
+#   Prom. experticia = 28/5 = 5.60   Prom. opinión = 32/5 = 6.40
+2 1 2 3
+5
+
+9001|Zoe Ñáñez|4|8
+17|José Peña|10|3
+450|Inés Ibáñez|0|8
+1000000|Óscar Güiza|10|3
+33|María del Mar Ruiz|4|10
+TEMA|Movilidad
+1000000 33 17
+TEMA|Educación superior
+450 9001

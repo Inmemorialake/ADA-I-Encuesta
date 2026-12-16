@@ -1,0 +1,18 @@
+[8.00] Educación superior:
+    [8.00] Pregunta 2.1: (9001, 450)
+[5.33] Movilidad:
+    [5.33] Pregunta 1.1: (33, 17, 1000000)
+Lista de encuestados:
+{1000000, 17, 9001, 33, 450}
+
+Resultados:
+Pregunta con mayor promedio de opiniones: [8.00] Pregunta 2.1
+Pregunta con menor promedio de opiniones: [5.33] Pregunta 1.1
+Pregunta con mayor promedio de experticia: [8.00] Pregunta 1.1
+Pregunta con menor promedio de experticia: [2.00] Pregunta 2.1
+Encuestado con mayor experticia: {id: 1000000, Nombre: Óscar Güiza, Experticia: 10, Opinión: 3}
+Encuestado con menor experticia: {id: 450, Nombre: Inés Ibáñez, Experticia: 0, Opinión: 8}
+Encuestado con menor opinión: {id: 1000000, Nombre: Óscar Güiza, Experticia: 10, Opinión: 3}
+Encuestado con mayor opinión: {id: 33, Nombre: María del Mar Ruiz, Experticia: 4, Opinión: 10}
+Promedio de experticia: 5.60
+Promedio de opinión: 6.40

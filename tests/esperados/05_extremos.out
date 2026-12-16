@@ -1,0 +1,20 @@
+[10.00] Todo en diez:
+    [10.00] Pregunta 2.1: (5, 6, 7)
+    [10.00] Pregunta 2.2: (8)
+[0.00] Todo en cero:
+    [0.00] Pregunta 1.2: (2, 3, 4)
+    [0.00] Pregunta 1.1: (1)
+Lista de encuestados:
+{8, 7, 6, 5, 4, 3, 2, 1}
+
+Resultados:
+Pregunta con mayor promedio de opiniones: [10.00] Pregunta 2.1
+Pregunta con menor promedio de opiniones: [0.00] Pregunta 1.1
+Pregunta con mayor promedio de experticia: [10.00] Pregunta 2.1
+Pregunta con menor promedio de experticia: [0.00] Pregunta 1.1
+Encuestado con mayor experticia: {id: 8, Nombre: Hugo Vela, Experticia: 10, Opinión: 10}
+Encuestado con menor experticia: {id: 1, Nombre: Ana Mora, Experticia: 0, Opinión: 0}
+Encuestado con menor opinión: {id: 4, Nombre: Diego Luna, Experticia: 0, Opinión: 0}
+Encuestado con mayor opinión: {id: 5, Nombre: Elena Cruz, Experticia: 10, Opinión: 10}
+Promedio de experticia: 5.00
+Promedio de opinión: 5.00

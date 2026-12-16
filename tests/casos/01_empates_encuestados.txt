@@ -1,0 +1,25 @@
+# Propósito: desempates entre encuestados de una misma pregunta (opinión, experticia, id asc).
+#
+# Cálculo a mano (ver 02-especificacion.md §4):
+#   1.1 = {2,4,1,3}: opiniones 7,9,7,7. Primero 4 (op 9). Con op 7: el 3 tiene exp 8; el 1 y el 2
+#         empatan en exp 5 y va primero el id menor.           Orden: (4, 3, 1, 2)
+#         prom_op = 30/4 = 7.50   prom_exp = (5+5+5+8)/4 = 23/4 = 5.75
+#   1.2 = {7,5,6}: todo igual (op 4, exp 3), decide el id.     Orden: (5, 6, 7)
+#         prom_op = 12/3 = 4.00   prom_exp = 9/3 = 3.00
+#   Tema: (7.50 + 4.00)/2 = 5.75
+#   Global (exp desc, id DESC): exp 8: 3 | exp 5: 4,2,1 | exp 3: 7,6,5
+#   Menor experticia = último de la global = 5.
+#   Menor opinión = último según op desc, exp desc, id asc: entre 5,6,7 (todos iguales) es el 7.
+#   Prom. experticia = 32/7 = 4.571 -> 4.57   Prom. opinión = 42/7 = 6.00
+1 2 2 4
+7
+1|Ana Mora|5|7
+2|Beto Ríos|5|7
+3|Carla Paz|8|7
+4|Diego Luna|5|9
+5|Elena Cruz|3|4
+6|Fabio Gil|3|4
+7|Gina Soto|3|4
+TEMA|Empates internos
+2 4 1 3
+7 5 6

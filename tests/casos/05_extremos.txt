@@ -1,0 +1,26 @@
+# Propósito: valores en los bordes (todo 0, todo 10) y preguntas con n = NMIN = 1 y n = NMAX = 3.
+#
+# Cálculo a mano:
+#   1.1 = {1} y 1.2 = {4,2,3}: todo en 0  -> promedios 0.00; va primero 1.2 (n = 3)
+#   2.1 = {7,6,5} y 2.2 = {8}: todo en 10 -> promedios 10.00; va primero 2.1 (n = 3)
+#   Dentro de cada pregunta todo empata: id ascendente.
+#   Temas: tema 2 [10.00], tema 1 [0.00].   Global: exp 10: 8,7,6,5 | exp 0: 4,3,2,1
+#   Mayor op y mayor exp: 2.1 (n mayor). Menor op y menor exp: 1.1 (n menor, queda última).
+#   Mayor experticia: 8 (id desc). Menor: 1. Menor opinión: 4 (último por id asc). Mayor: 5.
+#   Promedios globales: 40/8 = 5.00 ambos.
+2 2 1 3
+8
+1|Ana Mora|0|0
+2|Beto Ríos|0|0
+3|Carla Paz|0|0
+4|Diego Luna|0|0
+5|Elena Cruz|10|10
+6|Fabio Gil|10|10
+7|Gina Soto|10|10
+8|Hugo Vela|10|10
+TEMA|Todo en cero
+1
+4 2 3
+TEMA|Todo en diez
+7 6 5
+8
