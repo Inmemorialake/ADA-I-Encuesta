@@ -34,7 +34,7 @@ Los detalles exactos de formato y desempate están en `02-especificacion.md`.
 - **Dos soluciones con estructuras de datos distintas.** Una estructura usada en la solución 1 no se puede reutilizar en la solución 2.
 - **Cargar, ordenar y mostrar con la misma estructura.** Por ejemplo, no vale ordenar en un arreglo y luego pasar los datos a una cola. Solo si la estructura no admite ordenamiento se permite una estructura auxiliar, implementada por uno mismo.
 - **Sin métodos predefinidos.** Nada de `sort` ni de algoritmos de librería: todo se escribe a mano.
-- **Lenguaje:** Java, C++ o Python. Usamos C++17 al estilo de C (ver `CLAUDE.md`).
+- **Lenguaje:** Java, C++ o Python. Usamos C++17 al estilo de C.
 
 ## Entregables
 

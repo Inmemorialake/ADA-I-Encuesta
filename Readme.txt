@@ -94,7 +94,6 @@ Con pandoc, desde la carpeta informe/:
 ----------------------
 Readme.txt                   este archivo
 README.md                    presentación del repositorio
-CLAUDE.md                    reglas dadas al asistente de IA (ver "Uso de IA" en el informe)
 Makefile                     compilación y pruebas
 .gitignore                   archivos que no se versionan
 

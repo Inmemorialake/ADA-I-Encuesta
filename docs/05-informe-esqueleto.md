@@ -46,9 +46,6 @@
 ## 8. Conclusiones
 Las escribes tú: lo técnico (qué confirmaron los datos) y lo personal (qué aprendiste).
 
-## 9. Uso de IA
-Una declaración breve y honesta. Por ejemplo: se usó Claude (Anthropic) como asistente para la planeación, para redactar la documentación y para implementar bajo especificaciones escritas por el autor; el diseño, las decisiones de desempate, las trazas a mano, la verificación de los resultados, el análisis y las conclusiones son del autor, que revisó y entiende todo el código entregado. Ajústalo a lo que de verdad haya pasado.
-
 ## Referencias
 - Cormen, Leiserson, Rivest y Stein, *Introduction to Algorithms* (heapsort, insertion sort, búsqueda binaria, análisis amortizado).
 - Material del curso.

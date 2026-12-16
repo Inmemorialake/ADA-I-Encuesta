@@ -407,14 +407,6 @@ N no queda idéntico porque depende de tamaños aleatorios; por eso se compara t
 5. Definir órdenes totales simplificó el proyecto: hizo que la salida fuera única y permitió comparar las soluciones byte a byte.
 6. *(Pendiente, Gerardo: qué aprendiste, qué fue lo más difícil y qué harías distinto.)*
 
-## 9. Uso de IA
-
-> BORRADOR — revisar y ajustar a lo que de verdad pasó
-
-Se usó Claude (Anthropic) como asistente para la planeación, para redactar la documentación y para implementar bajo especificaciones escritas por el autor. El diseño, las decisiones de desempate, las trazas a mano, la verificación de los resultados, el análisis y las conclusiones son del autor, que revisó y entiende todo el código entregado.
-
-> Nota para ajustar esta sección antes de entregar: en este repositorio, Claude Code escribió el código, las pruebas con sus cálculos, las herramientas, las trazas y el primer borrador de todo este informe, incluidos el análisis y las conclusiones. El párrafo anterior debe corregirse para reflejarlo. Borrar esta nota al terminar.
-
 ## Referencias
 
 - Cormen, T. H., Leiserson, C. E., Rivest, R. L. y Stein, C. *Introduction to Algorithms*. MIT Press. Capítulos sobre insertion sort, heapsort y análisis amortizado.

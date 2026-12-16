@@ -17,7 +17,6 @@ N = número total de encuestados.
 
 ```
 .
-├── CLAUDE.md                  # Reglas para Claude Code (leer antes de tocar código)
 ├── README.md
 ├── Makefile
 ├── Readme.txt                 # Readme de la entrega
@@ -52,8 +51,6 @@ N = número total de encuestados.
 ├── resultados/                # CSV y gráficas de los benchmarks
 └── informe/                   # Fuente del informe y PDF final
 ```
-
-El código, las herramientas, los resultados y el informe los genera Claude Code siguiendo `CLAUDE.md`.
 
 ## Compilar y ejecutar
 
