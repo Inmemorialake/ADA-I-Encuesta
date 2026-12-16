@@ -1,0 +1,44 @@
+# Mini Proyecto ADA I. Uso: make [all|sol1|sol2|test|lint|clean]
+CXX      := g++
+CXXFLAGS := -std=c++17 -O2 -Wall -Wextra -pedantic -Isrc
+
+COMUN := $(wildcard src/comun/*.cpp)
+SOL1  := $(wildcard src/sol1_listas/*.cpp)
+SOL2  := $(wildcard src/sol2_arreglos/*.cpp)
+UNIT  := $(wildcard tests/unit/*.cpp)
+
+# Solo se construye lo que ya tiene código fuente.
+BINS      := $(if $(SOL1),bin/sol1) $(if $(SOL2),bin/sol2)
+BINS_UNIT := $(patsubst tests/unit/%.cpp,bin/%,$(UNIT))
+
+obj = $(patsubst %.cpp,build/%.o,$(1))
+
+.PHONY: all sol1 sol2 test lint clean
+all: $(BINS)
+sol1: bin/sol1
+sol2: bin/sol2
+
+bin/sol1: $(call obj,$(COMUN) $(SOL1))
+bin/sol2: $(call obj,$(COMUN) $(SOL2))
+$(BINS_UNIT): bin/%: build/tests/unit/%.o $(call obj,$(COMUN))
+
+$(BINS) $(BINS_UNIT):
+	@mkdir -p $(@D)
+	$(CXX) $(CXXFLAGS) -o $@ $^
+
+# -MMD -MP genera las dependencias de los .h para recompilar lo necesario.
+build/%.o: %.cpp
+	@mkdir -p $(@D)
+	$(CXX) $(CXXFLAGS) -MMD -MP -c -o $@ $<
+
+test: $(BINS) $(BINS_UNIT)
+	@for t in $(BINS_UNIT); do ./$$t || exit 1; done
+	@bash tests/run_tests.sh $(BINS)
+
+lint:
+	@bash tools/lint.sh
+
+clean:
+	rm -rf bin build
+
+-include $(shell find build -name '*.d' 2>/dev/null)
