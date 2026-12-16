@@ -7,8 +7,7 @@ SOL1  := $(wildcard src/sol1_listas/*.cpp)
 SOL2  := $(wildcard src/sol2_arreglos/*.cpp)
 UNIT  := $(wildcard tests/unit/*.cpp)
 
-# Solo se construye lo que ya tiene código fuente.
-BINS      := $(if $(SOL1),bin/sol1) $(if $(SOL2),bin/sol2)
+BINS      := bin/sol1 bin/sol2
 BINS_UNIT := $(patsubst tests/unit/%.cpp,bin/%,$(UNIT))
 
 obj = $(patsubst %.cpp,build/%.o,$(1))
