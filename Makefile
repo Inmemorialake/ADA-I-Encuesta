@@ -33,6 +33,7 @@ build/%.o: %.cpp
 test: $(BINS) $(BINS_UNIT)
 	@for t in $(BINS_UNIT); do ./$$t || exit 1; done
 	@bash tests/run_tests.sh $(BINS)
+	@bash tools/comparar.sh
 
 lint:
 	@bash tools/lint.sh

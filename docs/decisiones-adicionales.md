@@ -15,3 +15,12 @@ Ambigüedades que aparecieron al implementar y la opción (la más simple) que s
 ## Limitación conocida
 
 La comparación de temas con `EPS = 1e-9` (fijada en la especificación) trata como iguales dos promedios que difieran en menos de 1e-9. Con preguntas de muchísimos encuestados podrían existir promedios distintos tan cercanos; en ese caso se aplicaría el siguiente criterio de desempate. No ocurre en ninguna de las pruebas.
+
+Otra limitación: la solución 2 reserva el registro con la capacidad N de la cabecera. Si un archivo inválido declara un N o un K descomunal (miles de millones), la reserva de memoria puede fallar y abortar el programa antes de llegar a la validación.
+
+## Pruebas y herramientas
+
+8. **Significado de `--orden-registro`.** `asc` es "ascendente según el comparador", es decir, el registro ya viene en el orden de la lista global (**peor** caso del insertion sort). `desc` es el orden inverso (**mejor** caso). No se refiere a la experticia.
+9. **`tools/referencia.py`.** La prueba cruzada compara además contra una implementación independiente en Python, con fracciones exactas. Las dos soluciones comparten comparadores, lector y formato, así que un error ahí no se vería comparándolas solo entre ellas. También produce los `.out` de los casos `10` a `13`.
+10. **`--max-valor` en el generador.** Limita la experticia y la opinión para provocar muchos empates en la prueba cruzada.
+11. **Mensaje esperado en los `err_*.txt`.** Cada uno lleva una línea `# ESPERA: <texto>` y se verifica que stderr lo contenga. Así se comprueba que falla por la validación correcta y no por otra.
