@@ -1,0 +1,7 @@
+orden,algoritmo,comparaciones,ms,ns_por_comparacion
+aleatorio,insertion sort,100885700,1847.970,18.32
+aleatorio,heapsort,511726,6.883,13.45
+asc,insertion sort,200610465,834.335,4.16
+asc,heapsort,529992,3.635,6.86
+desc,insertion sort,20030,0.171,8.54
+desc,heapsort,494322,3.858,7.80

@@ -1,0 +1,142 @@
+# generar.py K=3 M=4 nmin=5 nmax=15 semilla=10 max-valor=10 orden-registro=aleatorio
+3 4 5 15
+124
+15|Óscar Martínez|5|9
+35|Daniel López|8|0
+9|Íngrid Güiza|5|10
+18|Juan Ruiz|7|8
+95|Íngrid Pérez|5|8
+98|Camila Rojas|8|5
+56|Camila Rojas|2|2
+117|Andrés Vásquez|5|0
+13|Andrés González|4|1
+45|Lucas Torres|2|7
+43|Lucas Pérez|0|8
+106|Lucas Muñoz|6|4
+1|Óscar Muñoz|6|2
+83|Sebastián Rodríguez|7|0
+75|Juan García|0|10
+11|Alejandro Fernández|10|9
+7|Íngrid Rojas|2|7
+101|Alejandro Sánchez|8|8
+55|María José Güiza|1|5
+69|Alejandro García|10|6
+25|Andrés Fernández|10|4
+38|Luciana Fernández|8|9
+34|Daniel Pérez|3|2
+12|Óscar García|1|4
+36|Mateo Rodríguez|6|3
+107|Sebastián Martínez|10|6
+86|Juan Ruiz|9|5
+120|Sebastián López|6|6
+79|Alejandro Ñáñez|9|7
+47|Sebastián Vásquez|6|5
+14|Alejandro López|4|2
+37|Íngrid García|6|3
+67|Camila Ruiz|5|1
+28|Luciana Vásquez|4|7
+80|Íngrid Sánchez|2|0
+49|Andrés Martínez|0|2
+19|Andrés Muñoz|10|8
+84|Martina Díaz|1|8
+63|Óscar González|8|4
+100|Luciana Martínez|0|7
+123|Sofía Díaz|9|7
+42|Sebastián Pérez|1|9
+46|Óscar Muñoz|7|9
+102|Alejandro Ñáñez|9|1
+119|Alejandro Güiza|4|7
+116|Isabella Martínez|0|7
+53|Sebastián López|10|9
+17|Valentina Fernández|6|3
+108|Camila González|2|6
+94|Sofía Ñáñez|9|2
+91|Andrés Martínez|0|5
+27|Isabella Ñáñez|7|10
+66|Óscar López|9|6
+23|Valentina Güiza|1|0
+50|Camila Güiza|5|8
+103|Alejandro Martínez|0|0
+32|Sofía Sánchez|10|5
+44|Lucas Rodríguez|6|7
+10|Martina González|5|9
+2|Andrés Vásquez|8|6
+113|Sofía Muñoz|2|10
+16|María José Fernández|5|2
+33|Valentina Ñáñez|9|5
+6|Valentina Martínez|1|9
+41|María José Sánchez|9|10
+87|Sofía Díaz|10|8
+93|Íngrid Pérez|10|2
+88|Andrés Martínez|0|10
+26|Íngrid Ruiz|8|7
+76|Sebastián López|6|1
+40|Alejandro Torres|9|5
+110|María José Fernández|1|8
+104|Lucas Güiza|3|10
+8|Andrés Muñoz|5|4
+5|Íngrid Rodríguez|0|5
+114|Sebastián Vásquez|6|10
+111|Martina Martínez|1|10
+4|Juan Güiza|0|0
+68|Camila García|1|6
+21|Juan García|3|6
+78|Andrés Torres|8|2
+89|Alejandro Torres|10|3
+121|Valentina López|7|2
+31|Andrés Rodríguez|9|4
+24|Lucas Díaz|5|7
+97|María José Pérez|7|4
+99|María José Martínez|10|5
+81|María José Muñoz|7|5
+48|Íngrid Ñáñez|3|1
+70|Luciana Pérez|0|5
+65|Mateo López|8|10
+118|Luciana Ruiz|8|9
+77|Sofía Güiza|10|2
+122|Valentina Ñáñez|8|1
+71|Luciana Rojas|2|0
+96|Óscar Martínez|0|7
+124|Valentina Güiza|1|6
+52|Sebastián Ruiz|3|0
+60|Juan González|1|6
+74|Andrés García|2|0
+112|María José Muñoz|1|3
+61|Daniel Ruiz|8|10
+30|Valentina Vásquez|6|2
+22|Andrés Ñáñez|10|3
+58|Sebastián Pérez|9|6
+20|Camila Díaz|9|5
+85|Daniel Martínez|1|8
+72|Camila Martínez|4|3
+39|Luciana Torres|10|9
+54|Lucas Pérez|4|0
+90|Sofía Fernández|2|4
+64|Sofía Pérez|10|6
+92|Juan Rojas|4|7
+73|Mateo González|6|9
+82|Valentina Martínez|4|4
+59|Martina Ñáñez|1|6
+57|María José Muñoz|5|0
+3|Óscar Pérez|8|7
+115|Camila González|5|4
+51|María José Torres|9|0
+29|Íngrid Rojas|9|7
+105|Óscar Rodríguez|1|1
+62|Juan Vásquez|8|9
+109|Camila Rojas|10|10
+TEMA|Tema 1
+22 109 36 92 114 84 35 68 17 4 19 70 60 76
+81 15 77 3 26
+73 48 2 93 112 90 38 14 82 119 62
+45 33 80 51 20 30 43 94 12 105 40 95
+TEMA|Tema 2
+102 44 16 52 27 28 103 13 123 72 7 55 50 8
+122 66 97 24 108
+107 74 11 120 86 64 100 124
+83 53 29 21 65 121 91 9 61 56 58 71
+TEMA|Tema 3
+41 89 99 69 101 25 98 118 1 75 116 110
+79 57 31 104 113 117 85 39 88
+23 59 34 87 106 37 115 49 46 78 18 111 54 6 47
+96 32 10 42 63 67 5

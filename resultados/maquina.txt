@@ -1,0 +1,7 @@
+CPU: 12th Gen Intel(R) Core(TM) i5-12450H
+Cachés del núcleo usado: L1 48K, L2 1280K, L3 12288K
+RAM: 7.5 GiB
+Sistema operativo: Arch Linux (kernel 7.3.8-arch1-1)
+Compilador: g++ (GCC) 16.2.1 20260810
+Opciones: -std=c++17 -O2
+Metodología: mediana de 5 repeticiones, proceso fijado al núcleo 2, calentamiento de 100 ms antes de cada una, corte de 30 s, semilla 42

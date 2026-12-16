@@ -12,7 +12,7 @@ BINS_UNIT := $(patsubst tests/unit/%.cpp,bin/%,$(UNIT))
 
 obj = $(patsubst %.cpp,build/%.o,$(1))
 
-.PHONY: all sol1 sol2 test lint clean
+.PHONY: all sol1 sol2 test lint contar clean
 all: $(BINS)
 sol1: bin/sol1
 sol2: bin/sol2
@@ -37,6 +37,12 @@ test: $(BINS) $(BINS_UNIT)
 
 lint:
 	@bash tools/lint.sh
+
+# Herramienta para el análisis del informe; no hace parte de las soluciones.
+contar: bin/contar
+bin/contar: tools/contar_comparaciones.cpp $(call obj,$(COMUN)) build/src/sol1_listas/lista.o build/src/sol2_arreglos/arreglo.o
+	@mkdir -p $(@D)
+	$(CXX) $(CXXFLAGS) -o $@ $^
 
 clean:
 	rm -rf bin build

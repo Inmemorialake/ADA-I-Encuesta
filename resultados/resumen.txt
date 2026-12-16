@@ -1,0 +1,29 @@
+sol1: pendiente log-log = 2.226 (N de 1034 a 30139, 6 puntos)
+    solo N <= 10000: pendiente = 2.082
+    N=1034 total_ms=5.057 razon_ns=4.730
+    N=1792 total_ms=15.147 razon_ns=4.717
+    N=4935 total_ms=123.279 razon_ns=5.062
+    N=9724 total_ms=538.727 razon_ns=5.697
+    N=20031 total_ms=3357.967 razon_ns=8.369
+    N=30139 total_ms=9497.652 razon_ns=10.456
+sol2: pendiente log-log = 1.213 (N de 1034 a 998851, 11 puntos)
+    solo N <= 110000: pendiente = 1.108
+    N=1034 total_ms=0.978 razon_ns=94.452
+    N=1792 total_ms=1.702 razon_ns=87.882
+    N=4935 total_ms=5.505 razon_ns=90.922
+    N=9724 total_ms=10.172 razon_ns=78.965
+    N=20031 total_ms=23.802 razon_ns=83.153
+    N=30139 total_ms=39.024 razon_ns=87.020
+    N=50619 total_ms=68.848 razon_ns=87.034
+    N=101971 total_ms=162.895 razon_ns=96.014
+    N=202665 total_ms=477.418 razon_ns=133.628
+    N=503121 total_ms=1753.308 razon_ns=183.990
+    N=998851 total_ms=3986.527 razon_ns=200.257
+veces más rápida la solución 2:
+    N=1034: 5.2
+    N=1792: 8.9
+    N=4935: 22.4
+    N=9724: 53.0
+    N=20031: 141.1
+    N=30139: 243.4
+pendiente log-log de N log2 N en los mismos puntos = 1.099

@@ -1,0 +1,2624 @@
+# generar.py K=4 M=100 nmin=1 nmax=10 semilla=12 max-valor=10 orden-registro=aleatorio
+4 100 1 10
+2217
+1142|Íngrid González|5|4
+1995|Isabella Díaz|5|9
+439|Martina López|10|7
+1001|Juan Díaz|0|2
+883|Luciana Pérez|1|1
+1137|Camila Rojas|3|0
+2102|Lucas López|2|7
+311|Luciana López|10|4
+186|Camila Rojas|5|0
+1705|Juan González|6|4
+2001|María José Díaz|9|7
+1395|Camila López|7|9
+672|Alejandro Vásquez|2|1
+603|Alejandro Güiza|5|4
+381|Íngrid Rojas|1|9
+103|Camila López|2|3
+1945|Mateo Fernández|6|1
+1509|Alejandro García|9|10
+2079|Sofía Rojas|6|2
+1405|Luciana García|2|9
+942|Valentina Pérez|7|7
+903|Sebastián García|4|2
+873|Martina Díaz|4|4
+752|Alejandro Muñoz|0|4
+527|Andrés Pérez|7|5
+2147|Sofía Ruiz|2|7
+2132|Camila Ñáñez|7|3
+553|Isabella González|10|8
+1935|Sebastián González|1|1
+1316|María José García|5|8
+1197|Lucas González|1|7
+1104|Daniel García|10|5
+916|Luciana Díaz|1|4
+1058|Óscar Ruiz|8|4
+609|Óscar Fernández|6|10
+1893|Camila Pérez|2|6
+337|Isabella Rodríguez|5|4
+2042|Lucas Vásquez|4|2
+2031|María José Torres|3|7
+979|Andrés Rojas|2|4
+63|Daniel Muñoz|10|3
+869|Valentina Martínez|9|8
+2106|Martina Martínez|6|1
+558|Camila Ñáñez|6|8
+1086|Óscar Ruiz|7|7
+2135|Sebastián Sánchez|5|7
+948|Daniel Rodríguez|5|0
+464|Íngrid Ñáñez|6|0
+1539|Andrés Ruiz|10|8
+370|Sofía Díaz|5|2
+166|Daniel Ruiz|5|7
+1557|Juan Fernández|1|3
+843|Camila García|0|7
+90|Luciana García|3|6
+844|Luciana Vásquez|10|5
+1170|Luciana González|10|1
+1322|Mateo Torres|4|0
+1301|Mateo Rodríguez|8|5
+1160|Sebastián Fernández|2|3
+2144|Camila Rodríguez|6|3
+1401|Alejandro Vásquez|10|0
+1122|María José Díaz|4|7
+1423|Lucas Torres|3|6
+651|Andrés Rojas|6|1
+59|Alejandro Rodríguez|6|10
+1686|Sofía Sánchez|0|8
+2145|Alejandro Rodríguez|0|9
+510|Sebastián Martínez|9|7
+1503|Alejandro González|3|8
+48|Camila Pérez|5|4
+520|Martina Vásquez|7|3
+1819|Mateo Güiza|0|6
+2026|Camila Rodríguez|2|8
+1467|Alejandro López|10|9
+1740|Íngrid Muñoz|3|10
+1886|Íngrid Martínez|6|6
+560|Sofía Díaz|7|8
+1304|Martina Fernández|3|3
+1964|Sofía Díaz|6|7
+377|Mateo Torres|0|8
+1931|Sofía Pérez|8|6
+1246|Lucas Ñáñez|1|2
+1932|Andrés Pérez|9|2
+2160|Lucas Güiza|6|10
+1711|Juan Muñoz|6|5
+1548|Juan Vásquez|1|1
+909|Sofía Rojas|6|8
+1088|Daniel Fernández|0|5
+1742|Andrés Sánchez|5|7
+1445|Daniel López|6|7
+579|Juan García|0|3
+892|Íngrid Ñáñez|9|3
+667|Valentina Rodríguez|6|0
+864|Camila Díaz|3|8
+1013|Óscar Díaz|9|4
+102|Íngrid Muñoz|4|2
+1280|Sofía Sánchez|8|3
+597|Luciana Ñáñez|1|1
+777|María José Ñáñez|8|6
+936|Mateo Sánchez|5|10
+641|Lucas Sánchez|1|9
+45|Sebastián Torres|4|8
+2073|María José González|6|8
+418|Martina Fernández|9|7
+1733|Óscar Muñoz|10|1
+1874|Óscar Vásquez|6|5
+1361|Mateo Muñoz|1|9
+704|Sebastián Pérez|2|5
+640|Sofía Güiza|5|1
+521|Sebastián González|7|6
+778|Sebastián Sánchez|6|9
+1490|Juan Ruiz|4|9
+1064|Martina Ruiz|0|5
+1226|Óscar Pérez|0|8
+1799|Juan Pérez|9|2
+1950|Andrés Torres|10|0
+621|Lucas Muñoz|8|8
+717|Andrés Muñoz|8|7
+1010|Luciana Sánchez|2|7
+753|Martina Martínez|4|6
+1653|Íngrid González|10|8
+378|Óscar García|3|5
+1633|Sebastián Díaz|9|4
+178|Juan Pérez|10|2
+617|Daniel Fernández|9|1
+503|Isabella Sánchez|0|8
+737|Óscar Muñoz|10|10
+2097|Isabella Sánchez|6|8
+245|Íngrid Pérez|1|5
+624|Mateo González|3|5
+2011|Sebastián Pérez|6|6
+2116|Sebastián Rodríguez|1|0
+812|Camila Sánchez|0|7
+2072|Andrés Sánchez|3|5
+1863|Daniel Sánchez|5|3
+1044|Mateo Vásquez|2|2
+2215|Juan Rojas|1|7
+687|Luciana Díaz|8|10
+1849|Sofía Vásquez|8|2
+1540|Juan Güiza|0|10
+966|Óscar López|3|5
+891|Martina Ruiz|4|8
+1593|María José Vásquez|5|7
+1496|Íngrid López|0|1
+532|Luciana Díaz|1|9
+1776|Mateo López|9|10
+1619|Sofía Ruiz|2|1
+1602|María José Torres|9|8
+1938|Óscar González|5|5
+995|Óscar Güiza|5|3
+956|Camila García|6|3
+399|Andrés Vásquez|4|9
+456|Luciana Rojas|1|9
+1760|Alejandro Rojas|4|1
+874|Isabella Vásquez|8|3
+417|Daniel Vásquez|4|3
+1126|Lucas González|10|1
+852|Andrés Güiza|2|3
+1555|Sebastián Rodríguez|0|4
+902|Alejandro Güiza|10|8
+44|Lucas Sánchez|9|4
+1011|Juan Muñoz|2|4
+1962|Camila Rodríguez|1|3
+1148|Mateo Rojas|2|10
+1499|Valentina Rojas|7|4
+1471|Martina Ruiz|1|6
+286|Andrés García|2|10
+576|Luciana Fernández|8|7
+1537|Íngrid Torres|8|3
+1855|Mateo Torres|5|10
+666|Daniel Fernández|8|7
+1321|Sofía Díaz|8|9
+293|Sebastián Fernández|2|4
+1418|Alejandro Rodríguez|4|5
+173|Valentina Muñoz|0|1
+1661|Alejandro Fernández|10|8
+359|Valentina López|3|1
+427|Luciana García|10|5
+2085|Isabella Fernández|9|9
+898|Mateo Ruiz|1|9
+1726|Daniel González|2|7
+840|María José Fernández|9|2
+310|Mateo González|6|6
+1384|Sebastián Pérez|0|1
+1417|Daniel Pérez|5|4
+1290|Alejandro López|0|0
+269|Mateo Güiza|2|6
+1288|María José Díaz|0|7
+145|María José Díaz|10|0
+1469|Lucas Torres|5|2
+1297|Isabella Ñáñez|7|10
+2|Valentina García|8|5
+1778|María José Torres|6|7
+1533|Óscar Pérez|6|2
+887|Mateo Rodríguez|2|8
+1118|Andrés López|4|8
+465|Martina López|7|2
+1505|Camila Torres|4|0
+1775|Valentina López|5|5
+1165|Óscar Sánchez|6|9
+1900|Camila López|7|3
+1828|Óscar González|4|4
+273|Isabella Martínez|3|3
+38|Luciana Güiza|4|1
+117|Mateo Pérez|8|0
+129|Valentina Rodríguez|9|2
+2170|María José Martínez|7|4
+1459|Andrés Ñáñez|7|5
+1833|María José Güiza|10|3
+1609|Juan García|4|0
+236|Lucas González|6|10
+385|Camila González|7|0
+1306|Martina Güiza|1|3
+1767|Íngrid López|10|3
+366|María José Rojas|9|2
+999|Luciana Martínez|2|1
+1800|Sebastián Rojas|3|9
+1175|María José Vásquez|3|9
+1946|Martina Rojas|5|7
+1435|Juan Güiza|9|8
+1134|Lucas González|0|2
+1022|Mateo Ruiz|2|10
+1281|Sofía Rojas|5|7
+1479|Sofía Muñoz|6|9
+165|Óscar Rojas|9|8
+1266|Juan Rodríguez|7|6
+2005|Daniel Rodríguez|6|2
+725|Daniel Sánchez|9|2
+463|Isabella Muñoz|5|5
+934|Daniel Fernández|9|10
+240|Óscar Vásquez|3|10
+1339|Daniel Vásquez|6|3
+610|Daniel Ñáñez|3|2
+1816|Juan Ñáñez|5|3
+1916|Isabella González|7|9
+2125|Valentina López|9|8
+2090|Luciana Fernández|6|4
+2203|Alejandro Muñoz|0|1
+1703|María José Rodríguez|5|7
+1575|Alejandro Pérez|6|8
+316|Sebastián Sánchez|4|2
+703|Sofía Pérez|9|5
+939|Sebastián Rojas|2|1
+755|Isabella Torres|0|5
+490|Óscar Ruiz|5|4
+1581|Alejandro Ñáñez|7|4
+483|Daniel Pérez|7|6
+2076|Camila González|3|9
+1030|Camila Pérez|9|0
+762|Valentina Sánchez|6|8
+721|Valentina Díaz|3|7
+1605|Mateo Ñáñez|0|2
+498|Martina Güiza|8|9
+1394|Juan Díaz|0|8
+1532|María José Muñoz|5|6
+1651|Alejandro Rodríguez|5|2
+794|Camila Güiza|5|8
+428|Sofía Rojas|10|7
+1187|Valentina Rojas|8|4
+1196|Íngrid González|9|6
+1553|Lucas Güiza|6|2
+811|Luciana González|10|0
+647|Juan López|7|5
+1534|Íngrid Ruiz|10|2
+1052|Óscar Torres|5|8
+1961|Isabella Fernández|8|0
+658|Íngrid González|6|5
+2149|Lucas Pérez|10|1
+2196|Camila Rojas|2|2
+645|Luciana Díaz|10|7
+2151|Camila Rodríguez|5|4
+302|Martina Ruiz|3|2
+1293|Luciana Güiza|0|7
+1121|Valentina López|6|9
+1380|Martina Güiza|8|5
+1343|Martina Torres|10|0
+2053|Juan Sánchez|0|4
+2103|Lucas Vásquez|1|1
+2060|Íngrid Güiza|2|1
+526|Valentina Güiza|9|10
+1586|Daniel Vásquez|4|5
+2178|Juan Güiza|0|4
+1994|Juan Rodríguez|1|8
+821|Andrés Martínez|1|1
+84|Sofía Sánchez|5|9
+957|Sofía Díaz|10|6
+733|Íngrid Sánchez|9|3
+1354|Andrés Rojas|2|0
+127|Lucas Ruiz|7|1
+1315|Sebastián Rojas|8|5
+1554|María José Ruiz|2|4
+1700|Valentina Fernández|2|7
+268|Isabella Ruiz|9|6
+1408|Íngrid Pérez|7|8
+2134|Andrés Güiza|7|3
+1136|María José Fernández|8|8
+516|Alejandro Rodríguez|10|5
+2019|Juan Torres|4|5
+277|Martina González|4|4
+203|Juan Torres|8|0
+863|María José Ñáñez|0|10
+436|Daniel Fernández|2|9
+1385|Luciana Díaz|2|3
+1237|Luciana Torres|6|6
+1415|María José Torres|10|7
+2158|Camila Rodríguez|10|2
+1216|Juan Ruiz|9|5
+648|Sebastián Martínez|3|0
+111|Camila Pérez|7|0
+471|Íngrid Pérez|6|0
+122|Luciana Muñoz|0|0
+757|Isabella Martínez|8|5
+1453|Valentina Díaz|6|7
+1658|Alejandro Fernández|0|5
+1996|Daniel Sánchez|6|8
+599|Sofía García|3|4
+39|Martina Pérez|5|0
+1089|Alejandro Díaz|6|10
+1223|Óscar Rodríguez|2|5
+1454|Sofía López|0|10
+771|Luciana Torres|5|9
+696|Sebastián López|1|1
+1087|Valentina Sánchez|1|7
+67|Sofía Sánchez|0|3
+1009|Óscar Fernández|10|6
+1829|Alejandro Vásquez|8|7
+1449|Camila Ruiz|7|9
+1818|Andrés Güiza|10|1
+823|Juan Martínez|3|0
+1644|Sebastián Ruiz|8|10
+1761|Camila Fernández|4|6
+217|Andrés García|0|7
+1498|Sofía Martínez|10|7
+250|Óscar Martínez|10|4
+2108|Óscar Martínez|9|0
+1352|Alejandro Martínez|1|5
+1149|Luciana López|9|8
+451|Alejandro Rojas|9|1
+2087|Juan López|0|9
+1257|Óscar Rojas|9|7
+606|Lucas Pérez|6|3
+1598|Martina Fernández|9|7
+970|Sebastián Díaz|8|2
+1406|Lucas López|4|7
+1896|Martina Muñoz|6|10
+1055|Daniel Rodríguez|6|9
+1736|Andrés Rojas|1|9
+496|Camila Muñoz|9|7
+1514|Mateo Fernández|10|7
+1743|Martina Ruiz|7|9
+1110|Óscar López|0|4
+989|Sofía González|0|2
+1391|Íngrid González|6|7
+507|Valentina Díaz|7|9
+1349|Martina Rojas|8|8
+949|Alejandro Ruiz|3|10
+1099|Íngrid Díaz|1|10
+1894|Lucas López|10|7
+1161|Íngrid Muñoz|7|9
+1335|Juan López|0|3
+1693|Juan González|5|8
+1079|Alejandro Rodríguez|0|9
+791|Mateo Sánchez|10|1
+861|Mateo Rodríguez|6|0
+1600|Óscar Ñáñez|1|4
+1973|Juan Torres|8|2
+1920|Martina Ñáñez|7|3
+238|Camila Díaz|10|7
+635|Camila Pérez|3|10
+1259|Valentina Güiza|5|8
+1056|Luciana Vásquez|0|10
+1951|Lucas Muñoz|10|6
+904|Alejandro Torres|10|1
+306|Óscar López|7|5
+1116|Íngrid Torres|5|10
+492|Juan González|0|2
+1240|Martina Pérez|7|3
+158|Óscar Vásquez|9|7
+1107|María José González|9|2
+1191|Óscar Torres|5|2
+429|Isabella García|6|6
+860|Íngrid Muñoz|7|4
+375|Isabella Ruiz|2|0
+842|Isabella Díaz|2|10
+144|Martina Sánchez|4|10
+683|Lucas García|7|2
+272|Juan González|1|10
+1127|Daniel López|10|5
+329|Mateo Fernández|4|1
+1425|Juan Fernández|8|5
+1331|María José Fernández|2|9
+438|María José Martínez|8|1
+2199|Lucas García|9|4
+1728|Martina García|6|9
+1568|Sebastián Vásquez|2|6
+800|Sebastián Vásquez|1|6
+1185|Valentina González|3|3
+331|Isabella Torres|4|6
+1549|Camila Rojas|9|7
+655|Camila Ruiz|10|4
+2118|Daniel Ñáñez|3|6
+469|Sebastián López|6|4
+2150|Mateo López|2|1
+218|Alejandro Fernández|1|8
+804|Lucas Güiza|0|10
+182|Daniel Güiza|0|3
+1390|Juan Vásquez|4|1
+462|Camila Sánchez|1|1
+1707|Andrés Rojas|4|0
+813|Isabella Ñáñez|4|9
+1650|Sofía Martínez|6|9
+1272|Mateo Rojas|10|6
+2195|Óscar Muñoz|0|0
+1971|Alejandro Güiza|7|5
+504|María José Díaz|0|1
+1392|María José Pérez|10|7
+478|Luciana Martínez|5|10
+1456|Martina González|2|7
+775|Isabella Güiza|3|6
+1592|Mateo Vásquez|6|3
+2117|Daniel Güiza|5|10
+1865|Sebastián Torres|8|5
+975|Camila Muñoz|2|4
+1595|Sofía Sánchez|4|6
+722|Camila López|8|3
+1218|Daniel González|8|10
+2013|Óscar Díaz|10|0
+1083|Valentina Díaz|1|9
+1809|Isabella Güiza|3|3
+190|Camila Díaz|10|9
+872|María José Díaz|10|5
+561|Sofía García|2|2
+1517|Sebastián López|9|1
+2154|Luciana González|2|8
+868|Valentina Martínez|3|9
+2015|Mateo López|8|9
+1614|Alejandro Torres|9|5
+1899|María José Muñoz|8|1
+1542|Mateo Pérez|1|4
+1036|Valentina Pérez|10|7
+229|Sofía Sánchez|4|6
+1307|Juan López|0|10
+2179|Isabella Ruiz|6|1
+987|Óscar Pérez|3|1
+1429|Martina Muñoz|1|7
+668|Juan Ñáñez|4|5
+454|Óscar Muñoz|1|4
+2191|María José Díaz|9|9
+400|Juan Torres|4|6
+1411|Sebastián Rodríguez|0|3
+1319|Juan Güiza|2|3
+760|María José Güiza|10|9
+289|Valentina Güiza|6|10
+689|Andrés Vásquez|3|0
+1891|Luciana Rojas|0|8
+2082|Isabella González|2|7
+1167|Sofía Ñáñez|4|10
+643|Sebastián García|0|1
+1133|Alejandro Torres|1|5
+75|Valentina Fernández|1|3
+266|Íngrid Martínez|2|4
+913|Sofía López|6|2
+1969|Sofía Ruiz|4|4
+123|Óscar Martínez|4|10
+121|Juan Rodríguez|10|7
+300|Íngrid Sánchez|2|4
+1721|Lucas Ñáñez|7|5
+688|Mateo Ñáñez|5|0
+1314|Isabella Sánchez|8|2
+1059|Camila Muñoz|0|3
+1261|Sofía Díaz|9|2
+154|Camila Pérez|10|5
+1171|Luciana Sánchez|0|6
+1878|Sebastián Ñáñez|3|10
+1267|Isabella Ruiz|8|5
+1254|Íngrid Martínez|7|6
+690|Íngrid Muñoz|10|3
+332|Íngrid Fernández|7|3
+1881|Andrés García|10|10
+1131|María José Rojas|2|2
+639|Luciana López|10|10
+192|Valentina Torres|10|0
+623|Lucas Pérez|6|5
+1023|Óscar Díaz|4|9
+1076|Juan Rojas|1|6
+364|Valentina Güiza|4|1
+1929|Óscar Rodríguez|10|10
+538|Juan García|3|4
+1839|Valentina López|1|0
+890|Isabella Fernández|2|1
+184|María José Vásquez|0|4
+27|Lucas López|10|4
+152|Daniel Ñáñez|6|5
+1208|Daniel Rojas|2|2
+355|Juan García|6|7
+512|Juan Ñáñez|3|3
+98|Sebastián Muñoz|3|0
+193|Valentina Rodríguez|5|8
+586|Valentina Rodríguez|4|1
+1519|Íngrid Díaz|3|7
+542|Luciana García|0|10
+2139|Isabella Sánchez|8|10
+1069|Martina Pérez|1|10
+1493|Alejandro Ñáñez|10|3
+2152|Camila Rojas|8|8
+1114|María José Muñoz|0|2
+251|Lucas Martínez|0|10
+1527|María José Ñáñez|8|5
+138|Sofía Sánchez|2|7
+1660|Alejandro Fernández|1|3
+1179|Óscar Vásquez|0|7
+604|Mateo Güiza|9|7
+1318|Martina Sánchez|5|5
+1024|Valentina Díaz|7|5
+1669|Daniel Sánchez|8|7
+1512|Sofía Ñáñez|5|7
+2054|Sebastián Díaz|10|0
+202|Alejandro Torres|7|10
+758|Daniel Sánchez|8|5
+224|Lucas Ñáñez|6|2
+1591|Lucas López|3|8
+1019|Andrés Ñáñez|8|7
+1230|Isabella Torres|4|7
+1026|Camila Díaz|0|4
+2029|Lucas González|9|0
+594|María José Díaz|9|1
+708|Martina Pérez|4|7
+1959|Daniel Güiza|2|4
+1680|María José González|4|5
+1173|Mateo Sánchez|6|0
+926|Lucas González|10|8
+1623|Daniel García|1|10
+699|Luciana Ñáñez|5|2
+1017|Íngrid López|9|5
+1003|Mateo Martínez|7|9
+2209|Martina Díaz|2|0
+1234|Íngrid Ñáñez|2|9
+328|Isabella Rojas|1|1
+692|Alejandro Rodríguez|7|2
+1360|Sebastián García|9|6
+447|Mateo Ñáñez|9|10
+923|Isabella Ñáñez|3|7
+2216|Mateo Díaz|7|9
+929|Daniel González|6|0
+32|Sebastián González|9|5
+2109|Sebastián Ruiz|3|8
+1564|Isabella Rodríguez|10|1
+261|Martina Fernández|7|4
+1201|Mateo Ruiz|9|2
+637|Luciana Ruiz|2|2
+4|Isabella Güiza|1|6
+1430|Sebastián Torres|4|8
+1965|María José Ruiz|9|0
+1933|Valentina Ruiz|3|10
+1480|Valentina Sánchez|4|7
+1506|Valentina Sánchez|1|8
+2207|Sofía Rojas|3|9
+1008|Sebastián Ruiz|6|7
+833|Andrés Vásquez|5|2
+537|María José Pérez|10|3
+56|Andrés Ñáñez|2|5
+1934|Camila Rojas|8|1
+414|Sofía Ñáñez|8|1
+1472|Íngrid Güiza|1|2
+1864|María José López|6|9
+858|Andrés González|7|6
+2204|Sofía Ñáñez|5|3
+857|Sebastián García|6|10
+489|Martina Pérez|2|10
+2161|Lucas Ñáñez|0|1
+946|Isabella Ruiz|9|1
+653|Camila Martínez|4|10
+1583|Daniel Fernández|2|8
+91|Óscar Sánchez|0|4
+1751|Martina Díaz|3|9
+951|Camila Muñoz|3|8
+1683|Lucas Ruiz|6|4
+1177|Íngrid Díaz|10|6
+2093|Sofía Ruiz|4|8
+1544|María José Pérez|3|2
+1914|Lucas Ruiz|1|8
+867|Camila Torres|10|2
+1245|Lucas Torres|5|7
+1915|María José Martínez|5|1
+352|Juan González|9|5
+468|Mateo Güiza|9|8
+1035|Isabella Fernández|5|5
+458|Juan González|6|8
+783|Luciana Torres|4|5
+2101|Martina López|8|4
+1190|Sebastián Muñoz|5|7
+796|Lucas Pérez|9|1
+283|Alejandro Torres|7|1
+1046|Óscar Díaz|8|10
+1898|Martina González|0|4
+1436|Sebastián González|2|5
+450|Luciana González|5|0
+30|Luciana Rojas|6|3
+1274|Sofía López|5|4
+2137|Alejandro Fernández|0|5
+204|Camila Güiza|6|6
+1198|Daniel González|2|1
+43|Valentina Fernández|5|5
+1210|Luciana Ruiz|7|6
+915|Martina Ñáñez|10|9
+712|Mateo Muñoz|5|9
+338|Sebastián Rojas|3|7
+806|Valentina Rojas|0|9
+1923|Alejandro García|7|2
+944|Alejandro Fernández|4|6
+1249|Sebastián Rojas|6|10
+900|Alejandro González|9|1
+1298|Valentina Martínez|5|4
+157|Valentina Ñáñez|2|7
+564|Camila Díaz|5|2
+726|Íngrid Pérez|8|1
+185|Camila Rojas|0|1
+2089|Sofía Díaz|2|1
+482|Isabella Ruiz|0|9
+1235|Camila Pérez|5|6
+665|María José González|3|2
+634|Andrés Vásquez|4|8
+1147|Sebastián Pérez|4|9
+47|Sofía Güiza|4|8
+211|Isabella Díaz|1|1
+2115|Sebastián Díaz|5|6
+106|Alejandro Ñáñez|7|3
+1647|Alejandro Ruiz|10|10
+1869|Mateo Ñáñez|0|5
+1481|Sebastián González|9|7
+608|Juan Muñoz|8|3
+2056|Lucas Pérez|2|9
+326|María José Vásquez|5|9
+180|Luciana Muñoz|10|7
+2084|Mateo Ñáñez|2|8
+879|Daniel García|6|3
+1199|Lucas Ruiz|0|1
+146|Juan Ruiz|10|0
+1338|Andrés Güiza|7|9
+919|Luciana Rojas|0|2
+130|Sofía Pérez|5|4
+2044|Alejandro Vásquez|1|6
+2062|Mateo Rodríguez|1|1
+1806|Íngrid Rojas|7|9
+413|Valentina Rojas|3|8
+1808|Juan Sánchez|1|1
+616|Luciana Pérez|10|0
+181|Andrés García|4|9
+1572|Camila González|10|4
+2081|Sebastián Fernández|2|6
+1597|Isabella Pérez|6|4
+580|Óscar Muñoz|6|1
+627|Íngrid Güiza|4|4
+360|Martina Fernández|10|3
+2075|Mateo Ñáñez|3|1
+611|Sebastián Torres|4|10
+92|Mateo Sánchez|10|9
+1|Martina Rojas|6|10
+1045|Mateo Güiza|9|4
+1942|Mateo López|1|10
+911|Andrés Güiza|1|1
+1180|Andrés Güiza|1|10
+1275|Luciana Muñoz|8|5
+35|Óscar Muñoz|10|10
+1629|Daniel Rodríguez|10|5
+1659|Mateo Fernández|8|2
+2003|Óscar Rodríguez|6|9
+1145|Lucas García|7|4
+1236|Lucas Fernández|8|8
+565|Alejandro Pérez|1|9
+1269|Juan Vásquez|9|7
+602|Alejandro Vásquez|9|4
+515|Óscar Rodríguez|0|6
+832|Isabella González|7|10
+1049|Isabella García|0|2
+1837|Alejandro Ñáñez|0|10
+2210|María José Sánchez|7|8
+1632|Juan Ruiz|2|6
+875|Sofía Güiza|9|5
+1295|Valentina Pérez|10|2
+200|María José García|0|3
+749|Isabella Martínez|6|9
+1678|Sebastián Rojas|8|3
+1265|Sebastián Muñoz|2|10
+1968|Isabella Sánchez|8|10
+124|Íngrid Ruiz|10|0
+421|Luciana Torres|0|10
+614|Juan Pérez|0|8
+2212|Camila Pérez|8|10
+1172|María José Rodríguez|7|8
+1212|Valentina Ruiz|6|1
+1635|Íngrid Muñoz|3|6
+1443|Sofía Ñáñez|8|7
+1124|María José Torres|0|4
+1437|Valentina Torres|10|9
+20|Daniel Muñoz|5|9
+1667|Lucas González|10|8
+1955|Martina Güiza|8|4
+1095|Alejandro Pérez|3|8
+1741|Sebastián Ñáñez|4|5
+1634|Luciana Díaz|9|6
+347|Valentina Fernández|1|4
+2046|Óscar Martínez|3|1
+1440|Sebastián Ruiz|4|0
+598|Camila Díaz|10|5
+1413|Luciana Díaz|3|1
+1382|Sebastián Güiza|8|8
+444|Alejandro Rodríguez|10|10
+691|Lucas García|4|2
+1774|Juan Vásquez|2|1
+287|Íngrid Muñoz|7|9
+1330|Martina Sánchez|7|3
+578|Juan Torres|3|3
+420|Valentina Ruiz|6|7
+33|Sebastián Díaz|4|8
+984|Íngrid Muñoz|0|4
+1782|Íngrid Muñoz|1|3
+1520|Sofía Fernández|4|6
+1325|Sebastián Rojas|1|2
+341|Martina Sánchez|0|10
+1188|Lucas González|0|1
+972|Alejandro Rodríguez|4|8
+2211|Martina Rojas|4|4
+1801|Lucas González|3|10
+1037|Valentina Rojas|2|5
+411|Martina García|3|8
+1789|Andrés Pérez|2|6
+1032|Íngrid González|3|10
+1367|Daniel Martínez|1|0
+619|Mateo López|10|5
+1163|Lucas Ruiz|3|0
+1508|Luciana Muñoz|7|8
+2027|Juan García|10|9
+768|Andrés García|0|10
+1463|Valentina Rodríguez|7|0
+1804|Alejandro Güiza|3|6
+1854|Andrés González|1|7
+1943|Óscar Rodríguez|1|6
+1232|Óscar García|7|5
+788|Daniel Díaz|3|6
+618|Óscar González|8|5
+906|Sofía Torres|2|10
+2071|Juan Díaz|4|10
+276|Andrés Martínez|8|5
+501|Camila Fernández|1|10
+2037|Alejandro Güiza|9|0
+191|Óscar Güiza|8|0
+1677|Juan García|0|8
+1529|Daniel Díaz|8|0
+301|Andrés Díaz|3|3
+1779|Sebastián Ñáñez|4|4
+1908|Íngrid Güiza|7|0
+455|Andrés García|1|0
+449|Valentina Güiza|0|7
+1624|Alejandro Torres|0|1
+921|Luciana Sánchez|7|8
+816|Sofía Sánchez|4|0
+101|Alejandro Güiza|6|3
+954|Valentina Díaz|5|10
+505|Isabella Muñoz|7|7
+1762|Óscar González|4|1
+13|Camila García|2|4
+1613|María José Sánchez|5|0
+291|Mateo Díaz|1|7
+99|Íngrid Torres|5|9
+12|Mateo López|1|5
+177|Mateo López|0|7
+1795|Íngrid Fernández|0|0
+801|Luciana Vásquez|7|1
+709|Camila Ñáñez|2|2
+2055|Íngrid González|1|1
+1859|Mateo Torres|5|1
+2002|Lucas Torres|10|8
+1152|Íngrid González|6|7
+695|Luciana Vásquez|7|2
+1028|Mateo Fernández|1|9
+116|Daniel Díaz|8|6
+1608|Juan López|8|9
+834|Sofía Sánchez|2|9
+2021|Isabella Rodríguez|6|0
+914|Isabella Muñoz|8|5
+1359|Alejandro Ñáñez|4|3
+343|María José Pérez|4|1
+1682|Alejandro Ñáñez|4|8
+592|Sebastián López|4|6
+1866|Martina Rodríguez|8|7
+1273|Lucas Sánchez|0|4
+1100|Sofía Torres|10|9
+1787|Luciana Díaz|7|4
+2096|Sebastián López|0|6
+1341|Sofía Ruiz|2|10
+739|Daniel Rojas|3|2
+1876|Martina Díaz|2|5
+491|Valentina Ñáñez|7|8
+176|Isabella González|9|6
+196|Sofía Martínez|4|10
+205|María José Ñáñez|4|10
+776|Lucas Ñáñez|6|6
+1138|María José Sánchez|2|10
+835|Sofía Pérez|6|9
+1040|Sebastián Ruiz|3|6
+928|María José Ñáñez|10|1
+1918|Íngrid Pérez|3|10
+1507|Íngrid González|3|4
+819|Mateo Ruiz|9|9
+333|Mateo Martínez|10|8
+220|Daniel Ruiz|7|1
+1646|Juan Sánchez|0|0
+2157|Camila Díaz|10|7
+1846|Valentina Güiza|9|7
+143|Óscar Pérez|1|9
+2112|Daniel Güiza|7|9
+254|Luciana Güiza|8|2
+1111|Sebastián Güiza|1|5
+1983|Daniel Vásquez|6|7
+2058|María José García|0|7
+2193|María José Rodríguez|3|4
+1963|Luciana Fernández|2|0
+652|Andrés Ñáñez|9|10
+2162|Sebastián Ñáñez|3|10
+267|Óscar González|3|4
+888|Sebastián García|10|3
+1573|Juan Pérez|8|0
+2068|Camila Martínez|10|5
+1403|Juan Pérez|5|8
+541|Lucas Ñáñez|2|6
+885|Mateo Fernández|10|7
+1468|Lucas García|1|10
+142|Luciana Muñoz|3|2
+2214|Isabella Fernández|1|9
+120|María José López|1|3
+77|Valentina Rodríguez|4|5
+700|Sebastián Ruiz|3|3
+1714|Juan García|6|10
+349|Sebastián Ñáñez|1|9
+1845|Andrés Güiza|2|0
+950|Valentina Torres|5|7
+282|Valentina Pérez|5|4
+1708|Valentina Rojas|3|1
+73|Sebastián Vásquez|9|6
+344|Óscar Ruiz|9|3
+2213|Luciana Güiza|4|5
+391|Sebastián Ñáñez|0|8
+1310|Andrés Muñoz|5|0
+495|Íngrid Güiza|8|6
+677|Daniel Martínez|2|9
+555|Alejandro Ñáñez|5|6
+1428|Luciana Sánchez|8|1
+86|Juan González|1|2
+303|Luciana Ruiz|3|4
+281|Lucas Díaz|9|3
+729|Juan Rojas|0|4
+2065|Sofía Díaz|3|10
+761|Andrés López|0|1
+932|Lucas Güiza|10|2
+1123|Camila Martínez|10|8
+104|Lucas Martínez|7|1
+1755|Camila Díaz|4|4
+350|Mateo González|6|2
+1786|María José López|1|7
+80|Mateo Sánchez|5|10
+1475|Óscar Martínez|10|6
+1750|Óscar Güiza|3|5
+841|Andrés García|10|9
+1494|Óscar Güiza|9|8
+1357|Martina Rojas|8|10
+49|Juan López|5|4
+314|María José Martínez|4|4
+1830|Alejandro Ruiz|5|2
+1303|Óscar Sánchez|9|4
+257|Luciana López|5|4
+369|Andrés Rodríguez|3|6
+1368|Lucas Pérez|3|8
+593|Sebastián Vásquez|1|5
+1513|Isabella Sánchez|9|3
+71|Daniel Muñoz|6|5
+7|María José Martínez|3|6
+1769|Óscar García|9|2
+115|María José Ñáñez|10|2
+188|Daniel López|8|1
+401|Juan López|5|10
+1815|Valentina Rodríguez|10|5
+1668|María José Díaz|8|8
+2104|Sebastián Ñáñez|8|4
+2202|Sofía Martínez|9|8
+1005|Sebastián Rodríguez|7|7
+953|Daniel Ruiz|1|0
+274|Sebastián Vásquez|4|10
+1243|Sebastián Güiza|0|4
+1679|Luciana Rodríguez|9|5
+2186|Juan Rojas|2|8
+1486|Valentina Sánchez|8|7
+2051|Óscar Muñoz|0|10
+540|María José Torres|5|6
+1031|Alejandro Ñáñez|4|10
+1927|Luciana Pérez|5|4
+895|María José Díaz|9|4
+2143|Valentina Torres|0|4
+1939|Daniel González|2|3
+544|Íngrid Díaz|1|5
+2153|Andrés Pérez|8|1
+255|Alejandro López|5|0
+1748|Juan Pérez|3|10
+10|Luciana Ñáñez|4|10
+525|Valentina Martínez|9|8
+656|Mateo Vásquez|5|8
+1182|Sofía Martínez|7|8
+730|Juan Rojas|5|0
+5|Isabella González|10|1
+1788|Alejandro Fernández|7|2
+1041|Daniel García|6|8
+1921|Juan Rojas|4|3
+1419|Camila Sánchez|1|3
+271|Lucas González|7|3
+697|Camila González|4|5
+294|Andrés Vásquez|2|5
+1988|Íngrid Rodríguez|3|8
+511|Camila Pérez|7|8
+485|Luciana Fernández|3|2
+1626|Daniel Rojas|6|3
+589|Valentina García|8|0
+941|Íngrid García|5|8
+2197|Andrés Vásquez|4|2
+1204|Lucas Fernández|8|10
+1892|Valentina Torres|1|6
+682|Valentina Pérez|7|9
+550|Alejandro Fernández|5|5
+1458|María José Vásquez|3|7
+633|Camila Martínez|10|4
+52|Íngrid López|4|4
+1673|Alejandro López|9|5
+2181|Mateo Pérez|1|5
+1407|Martina Muñoz|8|0
+1356|Lucas Díaz|8|9
+1752|Óscar Sánchez|0|6
+992|Íngrid Güiza|3|0
+1725|Sofía Güiza|8|5
+1132|Sebastián Muñoz|6|7
+221|Daniel Rodríguez|1|0
+70|Camila González|6|9
+1719|Lucas Pérez|1|6
+275|Mateo Pérez|9|7
+1007|Mateo Díaz|5|3
+1844|Juan Güiza|8|0
+219|Valentina González|3|9
+1857|Martina Pérez|2|8
+1027|Camila Sánchez|8|5
+2080|Daniel Sánchez|3|9
+2036|Alejandro Güiza|2|7
+766|Andrés Díaz|1|1
+1649|Alejandro Rojas|9|3
+105|Sebastián Ñáñez|7|4
+1868|Andrés García|3|9
+1641|Daniel Ñáñez|9|2
+215|Alejandro Díaz|7|3
+292|Óscar Torres|10|0
+481|Valentina Muñoz|6|7
+1487|Luciana Ñáñez|1|0
+924|Andrés Güiza|6|0
+889|Alejandro García|0|5
+1446|Isabella Sánchez|2|7
+1332|Andrés Martínez|2|5
+372|Juan Ñáñez|0|5
+702|Isabella González|4|7
+394|Alejandro Pérez|8|10
+2034|Luciana Fernández|3|4
+1511|Lucas Vásquez|4|4
+82|María José Pérez|6|3
+1387|Martina Torres|0|0
+1016|Andrés García|9|10
+60|Isabella Martínez|0|4
+153|Luciana García|8|1
+577|María José Torres|4|7
+917|Alejandro Ruiz|4|7
+1090|Daniel López|5|1
+675|Juan Martínez|2|5
+1439|María José Martínez|7|5
+1205|Daniel López|9|6
+168|Mateo Ñáñez|10|6
+74|Mateo González|7|4
+1183|Valentina Muñoz|1|3
+239|Martina Rodríguez|3|6
+1308|Mateo González|0|3
+559|Daniel González|2|1
+2020|Daniel Torres|10|6
+1603|Andrés González|5|3
+1639|Andrés López|2|2
+1665|Sofía Güiza|0|7
+1066|Sebastián Muñoz|1|3
+1369|Daniel Güiza|9|3
+1526|Valentina Rojas|3|3
+392|Isabella Fernández|9|7
+781|Íngrid Díaz|5|4
+354|Daniel Martínez|10|4
+42|Sofía López|9|6
+2126|Luciana Torres|3|5
+517|Mateo Díaz|6|2
+1958|Lucas Rodríguez|6|3
+1465|Daniel Vásquez|2|9
+1388|María José Martínez|1|0
+1194|Daniel Sánchez|5|1
+1320|Valentina Muñoz|9|5
+628|Valentina Güiza|5|0
+1543|Mateo Sánchez|9|0
+448|Andrés Rodríguez|1|3
+95|Juan Díaz|6|2
+195|Juan Ruiz|8|2
+2184|Isabella Muñoz|4|5
+1291|Óscar Rodríguez|4|9
+680|Juan Martínez|3|4
+763|María José Sánchez|10|10
+1777|Óscar Fernández|7|6
+965|Mateo Vásquez|10|5
+2131|Andrés Ñáñez|0|5
+1577|Mateo Ruiz|8|8
+85|Mateo Torres|4|6
+358|Andrés Rojas|6|0
+1765|Martina Rodríguez|1|1
+566|Juan García|7|3
+2175|Sebastián Rojas|10|5
+435|Alejandro Pérez|3|7
+367|Andrés Sánchez|4|9
+1262|Íngrid Sánchez|5|1
+159|Óscar López|1|6
+336|Juan González|0|10
+66|Juan Ñáñez|5|2
+1473|Isabella Ruiz|1|1
+11|Daniel Martínez|10|1
+1596|Juan López|1|3
+1814|Sebastián López|4|4
+711|Isabella Sánchez|4|2
+1366|Mateo Fernández|2|9
+1193|Luciana Ruiz|2|10
+792|Andrés Díaz|4|7
+770|Óscar López|9|5
+1889|Sebastián Díaz|1|4
+1154|Sebastián Ruiz|0|4
+1706|Juan Ñáñez|4|6
+2006|Juan López|10|9
+622|Íngrid Martínez|3|0
+1381|Camila López|1|10
+871|Daniel González|6|8
+1981|Andrés Vásquez|0|6
+1213|Sofía Fernández|7|1
+1098|Daniel Ñáñez|2|7
+1500|Alejandro Ñáñez|5|10
+1601|Juan Pérez|5|3
+53|Camila González|1|8
+470|Íngrid González|8|6
+285|Sofía García|3|5
+404|Juan Muñoz|2|7
+1373|Sebastián Ruiz|4|8
+351|Íngrid González|7|4
+1551|Daniel López|9|2
+1980|Luciana Díaz|8|0
+2092|Valentina Fernández|8|3
+234|Sofía Güiza|5|6
+29|Sebastián López|0|4
+1225|Isabella Torres|7|3
+1461|Valentina González|8|7
+1348|Sebastián Rojas|6|2
+319|Óscar Pérez|5|2
+1637|Alejandro Sánchez|4|5
+2194|Camila Díaz|4|8
+601|Daniel González|4|0
+1805|Sofía Díaz|2|4
+2030|Juan Güiza|10|8
+2039|Alejandro Vásquez|10|6
+1850|Óscar Vásquez|5|2
+825|Lucas Vásquez|4|6
+1071|Martina Vásquez|3|2
+1231|Lucas Fernández|8|3
+1279|Luciana Ruiz|10|3
+356|Isabella Díaz|3|6
+357|Mateo Ñáñez|10|9
+767|María José Torres|7|4
+1926|Íngrid Fernández|5|9
+1278|Mateo Ruiz|2|4
+1871|Valentina Muñoz|3|1
+110|Isabella Muñoz|9|7
+1922|Sebastián Vásquez|10|9
+750|Isabella González|9|9
+1075|Daniel García|5|6
+1051|Daniel Rojas|5|3
+824|Isabella Torres|4|8
+161|Óscar López|9|6
+773|Camila Torres|2|5
+452|Mateo Torres|1|8
+2038|María José Rojas|1|1
+674|Íngrid Ñáñez|1|7
+743|Alejandro Muñoz|2|8
+17|Isabella Fernández|6|5
+2040|María José Ruiz|7|4
+1713|Isabella Martínez|4|9
+1822|Lucas López|9|2
+258|Alejandro Güiza|5|8
+1139|Mateo Torres|4|3
+1410|Andrés Ruiz|0|9
+342|Sofía Díaz|1|1
+270|Isabella Vásquez|7|8
+2064|Lucas Díaz|6|7
+424|Valentina Torres|4|8
+1524|Daniel Sánchez|6|9
+1146|Luciana Martínez|0|4
+148|Juan Rojas|6|4
+432|Daniel Güiza|10|9
+1253|Martina Güiza|1|9
+1054|Valentina Fernández|5|7
+175|Sofía López|6|2
+582|Andrés Sánchez|10|2
+814|Óscar Ñáñez|2|9
+1977|Alejandro Fernández|6|1
+1396|Andrés Rojas|5|5
+585|Alejandro González|4|4
+307|María José Rojas|9|0
+2140|María José Fernández|1|5
+549|Daniel Sánchez|2|6
+967|Valentina Díaz|1|5
+1074|Sebastián Ñáñez|9|8
+1070|Daniel Díaz|8|10
+194|Sofía Güiza|3|6
+51|Íngrid Torres|7|1
+2163|Sebastián García|10|0
+1466|Andrés Vásquez|7|8
+1143|Isabella Díaz|6|2
+1535|Camila González|9|2
+1618|Isabella Vásquez|1|8
+1738|Alejandro Díaz|1|9
+278|Juan Muñoz|6|2
+1501|Daniel Ruiz|3|3
+2010|Martina Vásquez|10|8
+2167|Mateo Martínez|3|10
+587|Luciana Rojas|5|10
+836|Juan Ñáñez|8|5
+1174|Camila Rojas|2|0
+809|Camila Vásquez|3|7
+1476|Sebastián Martínez|7|4
+1276|Alejandro López|4|0
+2014|Sebastián Fernández|7|7
+1589|María José Rojas|6|5
+1097|Martina Pérez|7|1
+958|Sebastián Pérez|7|2
+1666|Sebastián Pérez|4|10
+1462|Martina Vásquez|1|1
+554|Íngrid Pérez|2|8
+1299|Luciana Pérez|0|2
+740|Alejandro Fernández|0|10
+1615|Íngrid Ruiz|1|7
+1184|Camila Sánchez|5|9
+1444|Luciana Fernández|1|1
+1836|Daniel Díaz|1|8
+1192|Martina Ruiz|6|8
+472|Mateo Sánchez|8|5
+412|Isabella Rojas|2|0
+1727|Alejandro Sánchez|4|5
+546|Íngrid Güiza|8|5
+789|Daniel López|1|2
+1020|Daniel Ruiz|1|2
+961|Valentina Güiza|3|10
+1902|Íngrid Muñoz|10|3
+990|Camila Rodríguez|4|3
+2091|Camila Ruiz|0|4
+1329|Valentina Güiza|9|2
+1421|Isabella Díaz|9|0
+72|Íngrid González|9|9
+2208|Óscar Pérez|10|4
+545|Mateo Pérez|9|2
+1821|Alejandro Ruiz|0|0
+1628|Sebastián Martínez|6|7
+1817|Mateo Sánchez|1|5
+383|Luciana González|7|6
+376|Isabella Fernández|10|2
+264|Camila Díaz|8|1
+1397|Luciana Güiza|7|0
+232|Camila Vásquez|5|9
+1853|Martina Sánchez|3|5
+670|Juan Rojas|1|9
+596|Lucas Pérez|10|7
+1371|Andrés Ñáñez|8|0
+1244|Luciana Martínez|7|10
+78|Óscar Sánchez|9|0
+297|Lucas García|1|4
+295|Isabella López|9|5
+981|Lucas Ñáñez|0|6
+1365|Sofía Ruiz|10|7
+296|Sofía Rojas|1|1
+2156|Lucas García|1|1
+787|María José González|7|6
+1671|Juan Sánchez|10|7
+2004|Isabella Muñoz|0|10
+893|Juan Torres|3|4
+227|Valentina Rojas|1|6
+209|Lucas Güiza|7|3
+1398|Mateo Ñáñez|7|8
+382|Valentina Fernández|2|7
+1207|Alejandro Muñoz|1|7
+2188|Sebastián Rojas|6|6
+1518|Juan Ñáñez|1|1
+859|Lucas Ñáñez|0|7
+1168|Alejandro López|1|2
+1563|Mateo López|9|0
+1907|Sebastián Díaz|2|9
+1749|Juan Güiza|3|8
+237|Martina Martínez|8|10
+403|Íngrid Martínez|8|8
+24|Camila Martínez|0|5
+2129|Daniel Rodríguez|7|10
+1689|Íngrid González|2|1
+878|Íngrid Ñáñez|2|9
+15|Lucas Martínez|8|1
+2174|Camila Torres|6|0
+1043|María José Pérez|9|8
+998|Luciana Torres|2|9
+886|Sofía Vásquez|7|8
+1135|María José Fernández|4|1
+728|Valentina Ñáñez|4|4
+1464|Alejandro Vásquez|10|1
+1085|Mateo Rojas|10|3
+1956|Andrés Fernández|6|9
+1758|Martina García|5|3
+1502|Daniel Fernández|1|6
+207|Sofía Torres|1|3
+440|Luciana Rojas|1|2
+817|Juan Pérez|7|9
+927|Mateo Ruiz|7|4
+838|Luciana Pérez|4|10
+2187|Isabella Güiza|6|0
+1610|Sofía Fernández|0|2
+1974|Juan Torres|6|7
+1062|Luciana Martínez|6|4
+638|Andrés Rojas|9|6
+1784|Andrés Martínez|5|9
+1944|Isabella García|7|5
+62|Camila Ruiz|7|6
+1913|Lucas Pérez|1|0
+865|Juan García|6|1
+802|Íngrid López|8|10
+1470|Lucas Rodríguez|5|7
+500|Martina Rodríguez|5|0
+1856|Martina Sánchez|3|4
+568|Andrés Sánchez|4|1
+34|Mateo Fernández|4|10
+1694|Valentina Fernández|6|3
+1491|Íngrid Martínez|7|3
+605|Luciana López|1|3
+732|Valentina Ñáñez|4|3
+425|Sebastián Sánchez|0|7
+81|Íngrid Güiza|6|5
+131|Luciana Güiza|2|7
+222|Sofía Torres|4|3
+459|Andrés Martínez|6|6
+1625|María José Pérez|8|3
+519|Martina Torres|3|0
+164|Íngrid Martínez|4|7
+1937|Valentina Sánchez|3|10
+346|Mateo González|0|8
+2182|Juan Ruiz|0|1
+345|Juan López|1|8
+457|Íngrid López|9|7
+1018|Mateo García|5|7
+1715|María José Martínez|5|8
+530|Daniel Ruiz|4|6
+1979|Daniel Díaz|8|5
+280|Óscar Ñáñez|8|2
+782|Sebastián Vásquez|3|5
+1798|Mateo Martínez|9|6
+705|Andrés Rodríguez|8|8
+2023|Martina Ruiz|7|8
+581|Íngrid Güiza|0|8
+1745|Óscar Muñoz|0|5
+1358|Sebastián Díaz|3|5
+881|Sebastián Rodríguez|9|4
+133|Íngrid Ñáñez|2|1
+1587|Isabella Vásquez|3|0
+803|Íngrid Rodríguez|8|9
+1640|Sofía López|8|7
+1130|Luciana Ruiz|10|4
+246|Óscar Díaz|5|1
+260|Luciana Rojas|1|4
+978|Martina Muñoz|2|10
+1217|Valentina López|3|9
+1092|Lucas Muñoz|6|2
+1584|Juan Díaz|5|1
+1746|Lucas Güiza|9|9
+2074|Óscar Rodríguez|7|6
+1091|Mateo Díaz|3|10
+748|María José Martínez|7|6
+1156|Isabella Sánchez|6|2
+822|Martina Rojas|0|7
+1424|Daniel Rojas|4|7
+1247|Luciana González|4|4
+1169|María José López|0|4
+1766|Valentina Ruiz|10|9
+1772|Sebastián Ñáñez|7|0
+1654|Daniel Díaz|5|0
+1260|María José Martínez|2|10
+539|Íngrid Pérez|4|3
+1781|Alejandro Muñoz|9|1
+1545|Juan Fernández|7|5
+1268|Óscar García|4|6
+514|Alejandro Pérez|2|1
+718|Óscar Martínez|6|4
+1812|Juan Rojas|1|1
+590|Lucas Ruiz|9|5
+528|Óscar Fernández|2|8
+896|Isabella Rojas|8|10
+2049|Daniel Muñoz|8|1
+943|Isabella Martínez|9|6
+1840|Camila Rodríguez|9|1
+368|Íngrid Rodríguez|6|3
+230|Alejandro Torres|5|10
+676|Isabella González|2|7
+613|Juan Güiza|9|10
+2128|Sofía García|8|2
+745|Sebastián Sánchez|9|2
+488|Alejandro Martínez|10|2
+630|Mateo Rojas|0|8
+484|Mateo Martínez|0|8
+1302|Isabella Díaz|2|2
+1599|Sebastián Pérez|2|7
+265|Alejandro Pérez|0|3
+2111|Alejandro Rodríguez|8|10
+764|Camila Ruiz|8|4
+479|Íngrid Muñoz|7|0
+1851|Camila Muñoz|3|4
+402|Isabella Rodríguez|6|2
+1484|Andrés Ruiz|6|1
+884|Alejandro Sánchez|3|2
+870|Sebastián Ñáñez|1|0
+2110|Daniel Rojas|4|6
+1181|Camila Martínez|4|0
+1525|Alejandro Torres|6|9
+327|Alejandro Rojas|7|6
+1627|Mateo García|3|6
+1103|Camila Pérez|2|10
+524|Daniel Díaz|9|10
+805|Valentina Rojas|6|7
+284|Luciana Díaz|2|2
+1474|Mateo Pérez|4|10
+2022|Juan Pérez|5|7
+141|Juan Martínez|1|10
+847|Isabella García|7|8
+1909|Íngrid Martínez|8|3
+1004|Sebastián Torres|0|9
+2172|Mateo Torres|5|0
+1227|Mateo González|7|1
+1905|Sebastián Fernández|7|8
+1872|Camila Ruiz|6|7
+397|Alejandro Güiza|1|5
+573|Sebastián Martínez|6|3
+759|Andrés Ruiz|10|3
+2169|Lucas Ruiz|1|3
+940|Isabella Vásquez|4|0
+612|Sebastián Díaz|8|4
+445|Valentina Martínez|1|4
+183|Sofía Muñoz|4|1
+1450|Mateo Muñoz|6|7
+1895|Juan González|4|2
+1928|Íngrid González|4|0
+569|Camila Vásquez|7|5
+937|Sofía González|9|0
+1311|María José Sánchez|10|4
+1452|Sofía Rodríguez|5|3
+2114|Martina Martínez|0|0
+882|Juan Díaz|5|10
+2086|Isabella López|0|1
+567|Alejandro Güiza|1|7
+395|Lucas Rojas|2|1
+1883|Andrés Ruiz|5|8
+607|Andrés García|0|7
+135|María José Ruiz|5|7
+298|Mateo Muñoz|10|2
+798|Martina García|2|8
+68|Juan Rojas|5|9
+151|Andrés Rodríguez|6|2
+309|Mateo Pérez|6|2
+1448|Daniel Fernández|5|8
+986|Luciana Güiza|0|7
+398|María José Ñáñez|2|3
+502|Alejandro González|1|4
+1957|Sebastián Güiza|1|4
+845|Óscar Rodríguez|9|4
+1730|María José Fernández|5|5
+1903|Óscar López|6|2
+1897|Juan Rojas|10|4
+405|Luciana Güiza|3|8
+1763|María José López|0|5
+162|Lucas Sánchez|9|0
+1460|Lucas Rodríguez|9|0
+1323|María José García|9|2
+901|Íngrid Pérez|7|7
+1604|María José Pérez|4|5
+774|María José González|0|7
+387|María José Ruiz|6|10
+1796|Íngrid Vásquez|9|7
+1664|Juan Sánchez|9|1
+1068|Sofía Güiza|9|2
+1648|Luciana Fernández|10|8
+1200|Camila Pérez|0|8
+815|Lucas Díaz|6|7
+1488|Sebastián González|4|6
+679|Óscar García|3|9
+252|Camila González|3|5
+1611|Óscar Vásquez|3|4
+1238|Luciana Güiza|5|9
+2192|Andrés Torres|0|6
+1582|Isabella Ruiz|3|3
+97|Alejandro Muñoz|9|0
+1924|Andrés González|7|4
+2206|Juan Martínez|5|4
+1978|María José Pérez|2|5
+1129|María José Vásquez|5|4
+26|María José Ruiz|4|4
+1164|Luciana Ruiz|1|10
+1053|Mateo López|1|0
+1710|Alejandro Pérez|5|6
+2130|Óscar Díaz|9|0
+2008|Daniel Sánchez|2|1
+797|Alejandro Díaz|9|1
+1277|Sebastián López|9|9
+955|Sofía Fernández|10|6
+991|Alejandro González|5|9
+1333|María José Rodríguez|8|2
+1697|Isabella Pérez|9|2
+249|Sofía González|2|3
+686|Sebastián Muñoz|0|8
+1867|Valentina Rodríguez|3|2
+2138|Sofía Sánchez|10|5
+2113|Luciana Vásquez|2|10
+1416|Valentina González|10|0
+1824|Íngrid Fernández|6|7
+1510|Sebastián Güiza|1|9
+1606|Juan Rodríguez|0|4
+2028|Andrés Rodríguez|1|2
+467|Sebastián Torres|10|2
+1670|Daniel Ruiz|2|9
+1431|Isabella Fernández|4|8
+1125|Lucas González|3|1
+1569|Valentina Martínez|6|8
+862|Sofía Sánchez|9|6
+126|Alejandro Vásquez|2|8
+744|Lucas Díaz|0|4
+1737|Óscar Muñoz|0|7
+947|Mateo Díaz|0|7
+1536|Sebastián Ruiz|4|5
+1140|Sofía Fernández|6|6
+248|Isabella Vásquez|2|6
+976|Sebastián Fernández|8|0
+746|Alejandro Muñoz|8|3
+1638|Sofía Rojas|7|0
+1870|Daniel Torres|10|10
+2205|Luciana Muñoz|2|10
+390|María José Torres|6|7
+1081|Luciana Rodríguez|1|5
+1858|Valentina Pérez|7|8
+790|Andrés Pérez|2|1
+2217|Juan García|3|5
+831|Alejandro Vásquez|8|8
+551|Luciana García|2|7
+136|Andrés Ruiz|1|3
+1327|Óscar Vásquez|10|1
+1712|Martina Ruiz|5|3
+1094|Andrés Rojas|0|8
+1588|Íngrid Díaz|5|6
+1153|Luciana Muñoz|2|10
+997|Juan García|3|0
+1941|Daniel Torres|4|7
+1166|Camila García|0|7
+1757|Andrés García|3|4
+684|Óscar López|3|9
+189|Isabella Martínez|4|2
+1300|Mateo García|8|8
+409|Martina Ruiz|0|7
+1530|Daniel Fernández|1|2
+918|Sebastián Sánchez|7|7
+741|Andrés Ñáñez|5|8
+233|Camila Ruiz|4|8
+324|Sofía Sánchez|10|4
+716|Íngrid Ruiz|9|7
+167|Lucas González|1|7
+1289|Sebastián Ruiz|2|10
+1630|Íngrid Rojas|7|0
+3|Luciana Güiza|0|5
+1832|Sofía Vásquez|0|6
+1353|Sofía Martínez|3|9
+2078|María José Fernández|7|1
+2127|Sebastián Sánchez|2|9
+312|Valentina Pérez|0|10
+1312|Andrés Güiza|7|5
+1561|Sofía Díaz|0|2
+1523|Alejandro Muñoz|2|5
+1080|Sebastián Muñoz|5|4
+1675|Juan Ruiz|6|3
+335|Camila Pérez|3|4
+1150|Sebastián González|8|0
+2190|Camila García|0|3
+1282|Daniel Rodríguez|9|1
+1848|Mateo Ruiz|3|5
+706|Martina Torres|9|8
+1077|Sebastián Martínez|1|7
+1885|Lucas González|7|4
+719|Isabella Vásquez|1|7
+826|Mateo Torres|6|8
+571|Daniel Díaz|9|10
+132|Mateo González|1|3
+506|Alejandro Vásquez|9|6
+1823|Sofía Güiza|7|0
+41|Lucas Fernández|6|6
+2066|Andrés Muñoz|9|5
+1012|Daniel Díaz|8|6
+1222|Óscar Pérez|9|2
+1342|Alejandro López|0|3
+2164|Martina Muñoz|7|0
+1455|Daniel Vásquez|3|7
+61|Sebastián González|3|3
+1495|Óscar Vásquez|4|7
+14|Isabella Muñoz|0|7
+2173|Lucas López|1|6
+1078|Luciana García|8|8
+1631|Luciana Pérez|6|10
+2063|Íngrid López|5|7
+969|Isabella Martínez|9|5
+2168|Sebastián González|0|10
+1344|María José González|2|0
+174|Lucas Torres|9|7
+212|Sofía Muñoz|4|8
+625|Martina Fernández|7|7
+430|Sebastián Ruiz|4|0
+982|Isabella Rojas|1|5
+2069|Alejandro López|7|2
+109|Luciana García|4|6
+1120|Alejandro Martínez|2|8
+1404|Sofía Rodríguez|8|9
+1162|Íngrid Rojas|8|5
+2047|Camila González|0|9
+1875|Martina Ruiz|1|9
+1807|Juan Torres|5|10
+522|Camila Güiza|6|9
+396|Óscar Sánchez|6|8
+76|Daniel Torres|3|4
+1811|Martina Rojas|3|10
+1383|Andrés Vásquez|8|7
+259|Valentina Díaz|4|4
+55|Martina Muñoz|0|2
+210|Sebastián García|2|0
+1952|Lucas Fernández|8|10
+1305|Daniel García|2|5
+28|Íngrid Rodríguez|4|8
+1355|Sebastián Pérez|6|6
+1879|Lucas Torres|8|2
+410|Daniel Sánchez|3|7
+922|Alejandro Pérez|9|9
+2007|Óscar Vásquez|10|9
+1155|Lucas Martínez|2|4
+149|Óscar Fernández|4|4
+742|María José Sánchez|4|3
+1550|Martina Fernández|10|10
+380|Martina Martínez|10|8
+1622|Andrés Rojas|2|4
+1375|Íngrid Sánchez|7|6
+1409|Daniel Rojas|8|6
+907|Isabella Rodríguez|3|5
+1029|Andrés Ruiz|7|5
+1970|Camila Muñoz|2|5
+738|Óscar Ñáñez|8|7
+615|Valentina Ruiz|10|0
+839|Óscar Rodríguez|4|8
+460|Martina Rodríguez|9|0
+2159|Sofía Pérez|1|2
+1702|Andrés Rojas|3|2
+710|Lucas Rojas|7|4
+466|Sebastián Pérez|10|5
+1241|Mateo López|7|4
+659|Mateo Torres|10|5
+1337|Martina Rojas|10|5
+1084|Isabella Fernández|6|6
+1006|Íngrid Rodríguez|9|10
+433|María José García|10|2
+2024|Martina Rodríguez|9|5
+16|Camila Ruiz|5|8
+772|María José López|2|7
+894|Juan Rodríguez|7|1
+1025|María José Díaz|10|7
+535|Juan Pérez|10|1
+160|Valentina Díaz|8|5
+1735|María José Ñáñez|8|8
+1925|Lucas Ñáñez|2|2
+1264|Luciana Pérez|6|6
+497|Alejandro Martínez|2|0
+1773|María José Fernández|2|8
+1350|Isabella González|5|5
+1993|Mateo Sánchez|5|9
+673|Luciana Pérez|5|2
+786|Valentina Rojas|2|6
+100|Martina Güiza|9|6
+1992|Andrés López|7|0
+313|Juan García|4|5
+1438|Isabella López|9|8
+1292|Lucas Rodríguez|7|5
+795|Íngrid Díaz|3|9
+1739|Mateo Sánchez|10|5
+1263|Andrés Ruiz|8|8
+1233|Lucas Muñoz|2|0
+849|Juan Pérez|0|5
+1364|Juan Fernández|7|10
+1936|Mateo López|0|8
+818|Camila Rojas|5|7
+2105|Sofía Güiza|1|2
+523|Daniel García|4|8
+1780|Sebastián Ruiz|0|2
+552|Íngrid Díaz|8|0
+199|Mateo Fernández|10|9
+1328|Valentina Pérez|10|10
+735|Alejandro Güiza|3|5
+754|Camila Fernández|1|4
+1376|Martina Pérez|8|6
+1552|Martina López|1|0
+1433|Sebastián Rojas|7|1
+930|María José Rojas|1|1
+1014|Andrés Muñoz|5|8
+320|Daniel Vásquez|5|3
+1426|Isabella Díaz|8|5
+820|Daniel Vásquez|7|3
+431|Martina García|3|2
+1704|Mateo Martínez|10|6
+1270|Camila Ruiz|2|10
+89|Luciana López|5|3
+40|Isabella Pérez|3|2
+1102|Sofía Sánchez|2|10
+241|Lucas Muñoz|6|6
+473|Juan Ñáñez|1|4
+2100|Daniel Rodríguez|4|4
+1594|Sebastián Rojas|0|6
+1790|Valentina Vásquez|8|3
+2155|Juan Sánchez|8|7
+1698|Isabella López|1|0
+2077|Daniel López|8|9
+1362|Sofía López|5|3
+1556|Daniel Ñáñez|3|1
+8|María José Pérez|5|3
+2180|Sofía López|4|10
+2141|Isabella Rojas|2|3
+1559|Íngrid García|7|9
+1558|Isabella Rodríguez|9|1
+1399|Andrés Díaz|10|6
+1662|Lucas Pérez|9|6
+747|Sofía Ruiz|7|0
+1912|Martina Pérez|10|4
+31|Martina Ruiz|9|5
+87|Camila Muñoz|0|2
+1674|Andrés Fernández|0|8
+2136|Daniel Ñáñez|6|1
+588|Juan Ñáñez|3|5
+1636|Sebastián Ruiz|8|2
+660|Alejandro Ñáñez|8|8
+2107|Andrés Ruiz|5|6
+198|María José García|2|6
+2185|Camila Rodríguez|5|9
+247|Sebastián Martínez|3|8
+508|Óscar García|5|5
+1967|Daniel Vásquez|1|4
+1847|Sofía Rojas|7|0
+1158|Luciana Muñoz|8|6
+663|Juan Muñoz|10|5
+985|Alejandro Rojas|7|6
+139|Sebastián Ñáñez|0|5
+1178|Camila Fernández|6|7
+664|Luciana Fernández|10|0
+584|Lucas Muñoz|10|4
+2052|Sebastián Torres|2|1
+1294|Andrés López|10|0
+1347|Sofía Rodríguez|6|6
+1695|Alejandro Díaz|7|1
+434|Óscar Torres|5|4
+1574|Valentina Vásquez|9|1
+935|Sebastián Ruiz|10|7
+54|Sofía Fernández|5|1
+1797|Juan Ñáñez|1|6
+1696|Valentina García|9|1
+1412|Valentina García|4|4
+1063|Sebastián Ñáñez|2|1
+1482|Óscar Ruiz|5|1
+1785|Isabella López|3|6
+908|Daniel Martínez|7|4
+1580|Sofía Vásquez|2|5
+962|Valentina Güiza|5|3
+1953|Martina Rodríguez|8|6
+443|Andrés Ñáñez|7|5
+2012|Isabella Ñáñez|6|2
+25|Lucas Vásquez|0|4
+1547|Andrés Rojas|8|5
+1688|Valentina Ruiz|10|2
+897|Camila Sánchez|0|8
+827|Íngrid Fernández|10|1
+698|Lucas Rodríguez|6|1
+1989|Óscar Fernández|5|5
+1434|Valentina Torres|10|9
+583|Camila Güiza|0|3
+1906|María José Fernández|2|6
+1954|Camila Rodríguez|0|8
+487|Sebastián Rodríguez|3|6
+1692|Martina Ruiz|0|10
+2059|Luciana Vásquez|0|9
+1477|Luciana Díaz|3|4
+2009|Daniel Pérez|6|8
+475|María José González|7|8
+662|Martina Fernández|3|0
+1442|Sebastián Fernández|3|9
+1546|Daniel García|8|1
+125|Íngrid Ruiz|6|1
+828|Camila Sánchez|0|7
+1948|Isabella Vásquez|8|10
+216|Lucas González|8|6
+304|Isabella Rojas|0|2
+644|Daniel Ñáñez|6|10
+231|Camila Güiza|2|4
+1645|Sebastián Sánchez|7|4
+2035|Isabella Vásquez|2|4
+2018|Sebastián Vásquez|4|3
+2025|María José Martínez|7|4
+534|Sebastián Rojas|2|9
+499|Sofía López|2|9
+785|Martina González|2|10
+968|Óscar Sánchez|10|8
+1718|Luciana Vásquez|3|10
+442|Camila Rojas|3|8
+734|Camila Ñáñez|10|5
+646|Alejandro Martínez|4|1
+632|Sebastián Martínez|5|3
+2045|Íngrid Sánchez|1|2
+23|Valentina López|5|4
+974|Camila Martínez|9|1
+1108|Mateo Rodríguez|4|0
+1414|Valentina González|1|4
+600|Íngrid Vásquez|3|9
+137|Valentina Güiza|8|0
+1723|Lucas Rodríguez|3|6
+108|Camila Díaz|6|9
+1976|Óscar García|10|10
+1203|Juan Fernández|5|7
+1106|Óscar López|7|1
+1402|Lucas López|8|9
+1400|Lucas Güiza|2|6
+197|Juan García|10|7
+1709|Daniel Fernández|4|10
+1176|Daniel Ñáñez|4|9
+547|Lucas González|7|8
+1576|Camila Fernández|5|10
+1570|Martina Sánchez|1|1
+650|Sofía Torres|4|8
+6|Isabella García|3|4
+1701|Valentina Güiza|8|2
+2120|Óscar Pérez|6|2
+423|Isabella Vásquez|5|10
+2083|Valentina Muñoz|3|4
+1117|María José Ñáñez|8|2
+379|Lucas Güiza|10|1
+1656|Daniel García|1|9
+1699|Alejandro Ruiz|1|9
+2123|Óscar Vásquez|2|6
+1389|Daniel Fernández|4|4
+2142|Valentina Torres|2|6
+780|Luciana Sánchez|6|3
+574|Isabella Sánchez|7|1
+206|Camila González|9|8
+1224|Luciana Martínez|6|7
+756|Lucas Ruiz|6|0
+163|Sofía Rodríguez|1|9
+931|Alejandro Ruiz|0|0
+453|Lucas Ruiz|3|6
+1834|Sebastián López|0|0
+657|Daniel Rodríguez|3|2
+1432|Luciana González|7|6
+226|Óscar Torres|9|8
+2000|Valentina Güiza|1|3
+1655|Sofía Rodríguez|6|8
+1255|Martina Vásquez|9|9
+1793|Luciana Vásquez|0|6
+678|Óscar Fernández|5|0
+408|María José Güiza|2|8
+317|Valentina García|10|5
+407|Andrés Muñoz|9|10
+1096|Martina González|6|2
+65|Martina Martínez|10|0
+223|Daniel Rodríguez|1|10
+1720|Lucas Ñáñez|6|10
+389|María José González|5|0
+494|Luciana Sánchez|9|8
+493|Mateo García|7|1
+262|Sebastián Torres|3|9
+854|Alejandro Torres|5|3
+69|Juan Pérez|2|3
+920|Óscar Ñáñez|1|6
+1831|Daniel Rodríguez|9|2
+1285|Juan Sánchez|5|4
+1947|Sebastián González|10|1
+1256|Luciana Ñáñez|2|0
+799|Martina Díaz|3|5
+1039|Sofía González|1|6
+1919|Andrés Díaz|0|9
+1287|María José González|0|10
+642|Andrés García|4|0
+1910|Sofía García|3|4
+1884|Sebastián Muñoz|5|10
+169|Isabella Güiza|4|5
+1528|Luciana Pérez|0|3
+1901|Íngrid Ruiz|5|3
+1186|Camila Martínez|0|0
+83|Daniel Vásquez|2|2
+964|Andrés Martínez|7|7
+187|Íngrid García|4|6
+2148|Andrés Ruiz|4|3
+1770|Íngrid Sánchez|5|9
+960|Isabella García|3|0
+848|Alejandro Pérez|3|9
+1565|Luciana Ruiz|4|10
+973|Valentina Ruiz|2|8
+1722|Juan Güiza|5|4
+1228|Alejandro González|1|1
+1061|Isabella Rodríguez|4|3
+938|Lucas Ruiz|0|3
+513|Juan Vásquez|4|5
+1835|Sofía Rodríguez|7|7
+2146|Íngrid González|4|6
+1211|Isabella Rojas|10|8
+1862|Sebastián Rodríguez|0|9
+384|María José Martínez|9|2
+837|Valentina Díaz|6|10
+575|Íngrid González|5|6
+1346|Mateo Díaz|9|7
+1657|Daniel López|0|9
+1999|María José Vásquez|2|7
+79|Lucas Rojas|8|3
+533|Sofía Fernández|6|9
+856|Martina Fernández|4|8
+2176|Camila García|4|9
+1691|Martina Muñoz|0|4
+1571|Mateo González|10|1
+1515|Íngrid Ñáñez|5|3
+112|Alejandro García|8|6
+557|Andrés Pérez|2|7
+373|Sofía Martínez|10|10
+2165|Sofía Ruiz|10|4
+1189|Daniel García|4|3
+543|Íngrid Sánchez|9|8
+1579|Andrés Vásquez|0|1
+107|Luciana Güiza|9|6
+1794|Íngrid Rojas|1|0
+2119|Mateo Güiza|0|5
+119|Íngrid Güiza|1|3
+334|Martina García|3|2
+685|Íngrid Vásquez|2|5
+214|Lucas Torres|4|9
+172|Alejandro Díaz|5|5
+1447|Juan Güiza|9|2
+363|Juan Sánchez|8|0
+808|Martina Ñáñez|10|7
+201|Íngrid Rojas|5|5
+486|Lucas Ruiz|6|7
+654|Valentina Muñoz|6|7
+244|Mateo Torres|2|2
+971|Valentina Fernández|5|8
+353|Sebastián González|3|1
+572|Sebastián Díaz|4|6
+263|María José Güiza|1|3
+793|Óscar Rojas|3|6
+1159|Valentina García|7|0
+1119|Valentina Ruiz|6|7
+518|Óscar García|6|5
+9|Daniel Güiza|5|1
+877|Valentina Muñoz|9|1
+1991|María José Torres|6|2
+570|Martina Vásquez|7|1
+1882|Isabella Sánchez|6|6
+1386|Sofía Vásquez|5|10
+980|Camila Ñáñez|10|6
+308|Mateo Fernández|2|5
+2124|Sofía López|5|4
+1239|Lucas Torres|8|8
+1972|Lucas Pérez|9|2
+288|Sofía González|3|2
+441|Camila García|10|1
+1877|Sebastián Ñáñez|3|6
+1813|Valentina García|9|1
+1220|Isabella Fernández|8|0
+474|Daniel González|3|7
+671|Valentina Torres|4|4
+1729|Valentina Rodríguez|10|3
+1607|Mateo Güiza|0|10
+1504|Martina Torres|2|6
+1378|Martina Fernández|6|10
+242|Óscar Rodríguez|9|4
+636|Valentina Rojas|7|10
+1676|Íngrid Torres|10|10
+1985|Alejandro Pérez|6|9
+1684|Isabella Muñoz|3|4
+1060|Martina Ñáñez|9|8
+715|Camila Rojas|10|5
+113|Valentina Güiza|4|2
+1422|Juan Rojas|9|9
+1048|Andrés Díaz|6|0
+701|Camila Pérez|1|3
+1072|Mateo García|3|6
+1497|Isabella Sánchez|4|3
+243|Sofía García|8|4
+1987|Luciana García|0|2
+2088|Juan Sánchez|9|6
+114|Camila Muñoz|9|6
+388|Íngrid Díaz|8|9
+548|Alejandro García|4|6
+1997|Andrés González|2|3
+693|Isabella Rodríguez|2|8
+1141|Sebastián López|3|10
+1050|Óscar Muñoz|7|5
+118|Camila López|2|8
+1888|Camila González|6|5
+563|Sofía López|9|10
+591|Valentina Ñáñez|9|10
+21|Alejandro Rojas|5|9
+155|Daniel Rojas|0|9
+876|Valentina Fernández|10|9
+629|Íngrid Güiza|0|8
+1485|Sofía Pérez|9|4
+156|Camila García|0|10
+1998|Óscar González|6|2
+994|Sebastián Ruiz|2|7
+2057|Sebastián Ñáñez|0|8
+1756|Íngrid Pérez|5|8
+339|María José Ñáñez|10|0
+134|Lucas Pérez|5|8
+620|Martina Sánchez|0|6
+1082|Valentina Ruiz|10|0
+1326|Martina Sánchez|6|5
+2043|Lucas Rojas|8|6
+2016|Íngrid López|5|10
+1393|Martina Díaz|6|9
+1986|Sebastián Díaz|10|1
+362|Mateo González|8|5
+1873|Mateo García|2|4
+1377|Valentina Martínez|10|3
+830|Isabella Sánchez|4|6
+1271|Sebastián Rodríguez|10|4
+1451|Alejandro Rodríguez|0|1
+1313|Isabella Fernández|4|0
+851|Camila García|8|4
+1940|Sebastián Sánchez|6|6
+1420|Juan García|9|10
+850|Daniel Vásquez|5|4
+2067|Óscar Díaz|0|9
+720|Daniel Martínez|10|10
+361|Sebastián Rojas|6|5
+1522|Andrés González|2|8
+2198|Alejandro Ruiz|3|8
+1151|Camila García|4|6
+1516|Luciana García|4|3
+1324|Alejandro Muñoz|8|4
+426|Lucas López|9|2
+1642|Lucas Rodríguez|1|9
+1112|Luciana García|4|9
+170|Lucas González|5|5
+1792|Íngrid Fernández|3|8
+1560|Isabella García|5|0
+562|Andrés López|6|2
+899|Mateo Ñáñez|7|1
+93|Daniel García|1|7
+1033|Isabella González|0|8
+1441|María José Rojas|2|2
+386|Juan Fernández|2|9
+1843|Óscar Pérez|6|10
+1802|Daniel Güiza|10|0
+1783|Martina Rojas|8|5
+1620|Lucas Muñoz|4|5
+807|Alejandro Vásquez|10|3
+531|Íngrid Rojas|3|7
+1202|Andrés Güiza|9|1
+1065|Martina Torres|2|6
+1351|Valentina Rodríguez|9|6
+1930|Íngrid Vásquez|10|10
+945|Mateo Sánchez|6|9
+1960|Íngrid Muñoz|6|7
+784|Daniel Torres|10|3
+1590|María José Rojas|3|7
+1621|Andrés Güiza|9|1
+963|Alejandro Vásquez|9|5
+1340|Daniel Vásquez|1|7
+529|Óscar Martínez|2|9
+2050|Sofía Rodríguez|8|5
+925|Sebastián Vásquez|0|1
+1754|Alejandro García|5|9
+1128|Mateo Vásquez|8|4
+1093|Daniel Torres|1|0
+996|Andrés López|8|1
+315|Valentina Güiza|0|5
+724|Daniel Vásquez|8|9
+1221|Luciana Vásquez|8|8
+1744|Valentina García|7|6
+374|Martina Pérez|8|5
+1105|Lucas Rodríguez|6|7
+2033|Juan Fernández|6|2
+1309|Martina Díaz|8|7
+94|Valentina López|8|5
+1734|Isabella Fernández|8|5
+1949|Lucas Rodríguez|7|7
+64|Valentina Rojas|10|3
+731|Lucas Ñáñez|2|6
+279|Andrés García|7|7
+1317|Luciana Güiza|2|10
+1904|Isabella Rodríguez|5|0
+1000|Isabella Díaz|0|8
+1966|Luciana Ñáñez|7|10
+1982|Mateo Sánchez|7|1
+1860|María José Torres|2|8
+1283|Martina Rodríguez|7|3
+1759|Valentina Martínez|2|1
+846|Daniel González|10|6
+393|Alejandro García|5|6
+661|Martina Martínez|8|4
+290|Valentina Díaz|3|10
+1825|Juan López|2|9
+713|Martina López|8|4
+736|Luciana Díaz|2|2
+1284|Alejandro Pérez|7|3
+810|Alejandro Güiza|2|10
+1887|Sebastián Pérez|6|1
+1803|Isabella Vásquez|7|1
+1478|Alejandro Díaz|6|9
+1067|Camila Ruiz|9|1
+855|Valentina González|1|10
+1820|Juan Torres|9|3
+509|Camila Vásquez|5|3
+1687|Camila González|0|8
+765|Valentina Muñoz|5|10
+1984|Lucas Rodríguez|8|5
+1057|Luciana López|4|1
+1731|Martina Díaz|6|2
+1842|Isabella Pérez|9|2
+866|Daniel Fernández|3|4
+2048|Sebastián López|10|9
+1073|Daniel Rojas|9|7
+2189|Sofía Pérez|2|10
+779|Valentina Rodríguez|5|0
+1716|Sofía Rodríguez|5|1
+446|Sofía Rodríguez|10|7
+57|Óscar Torres|8|4
+829|Sofía Vásquez|10|5
+1652|Camila Rodríguez|3|0
+1209|María José González|4|10
+1562|Óscar Güiza|9|4
+325|Luciana García|0|10
+952|Daniel Ñáñez|3|3
+36|Mateo López|3|0
+1250|Luciana González|0|6
+1566|Óscar González|5|8
+1248|Lucas López|8|6
+1101|María José Güiza|6|0
+2099|Juan González|0|8
+305|Martina Fernández|2|3
+371|Isabella Ruiz|5|6
+1286|Sebastián González|0|3
+1047|Valentina García|7|7
+905|Andrés Pérez|9|2
+19|María José Ñáñez|1|9
+1229|Andrés Ñáñez|3|6
+1578|Juan Rodríguez|2|6
+1296|Valentina Rodríguez|5|2
+1363|Luciana Sánchez|5|0
+1483|Luciana García|7|1
+37|Isabella Rodríguez|10|4
+228|Luciana Ñáñez|7|5
+1541|Sebastián García|6|0
+1206|Alejandro Torres|2|9
+299|Sebastián Sánchez|0|6
+140|María José Díaz|9|2
+348|Juan Güiza|4|10
+416|Lucas Díaz|9|0
+22|Andrés Sánchez|2|5
+225|María José Ruiz|9|4
+1771|Lucas Torres|1|1
+213|Daniel Vásquez|9|9
+1258|Íngrid Sánchez|7|5
+1492|Lucas Ñáñez|9|3
+179|Luciana Ruiz|0|2
+480|Valentina Sánchez|8|8
+1242|Daniel Martínez|6|9
+171|Luciana López|6|7
+933|Martina Rodríguez|2|7
+88|Camila Díaz|6|5
+50|Andrés Ruiz|1|9
+631|Alejandro Vásquez|10|10
+1852|Juan Martínez|8|1
+1672|Luciana Rodríguez|1|10
+707|Íngrid Rodríguez|7|0
+208|Valentina González|3|4
+536|Sofía Pérez|5|3
+1791|Sofía Muñoz|1|10
+1917|Juan López|3|5
+2200|Luciana Rodríguez|3|0
+1538|Sebastián González|10|3
+1890|Isabella Díaz|3|6
+1764|Andrés López|0|2
+1612|Daniel Sánchez|7|2
+58|Juan Ruiz|4|7
+235|Íngrid Rojas|1|3
+330|Óscar Vásquez|10|3
+910|Isabella Fernández|1|8
+1015|Íngrid Güiza|9|5
+1643|Sebastián López|5|7
+1034|Andrés Muñoz|10|3
+1810|Sebastián Rodríguez|0|4
+1374|Sofía Ñáñez|10|0
+1732|Sofía Fernández|3|4
+1219|Valentina Ruiz|10|10
+1841|Óscar Ruiz|1|4
+1838|Óscar Ruiz|4|10
+437|Íngrid Torres|2|10
+714|Camila Díaz|3|6
+1880|Sofía López|6|10
+476|Mateo Muñoz|4|5
+318|Mateo Ñáñez|3|7
+1214|Lucas López|1|5
+2122|Daniel Ruiz|5|5
+1861|Óscar García|1|0
+1681|Andrés Ñáñez|8|6
+1585|Sebastián Rodríguez|9|7
+880|Valentina Güiza|3|3
+2041|Sofía Martínez|2|1
+461|Isabella Vásquez|4|10
+556|Luciana Fernández|1|3
+694|Daniel López|5|8
+1109|Mateo Ruiz|8|0
+1021|Martina Fernández|5|8
+147|Alejandro Rojas|6|8
+128|María José Güiza|1|10
+769|Sebastián Fernández|9|9
+988|Daniel Ñáñez|3|9
+1663|Íngrid Díaz|10|3
+1345|Luciana Ruiz|5|5
+669|Alejandro Rojas|8|2
+1747|Alejandro Vásquez|3|5
+96|María José Fernández|4|3
+1379|Sebastián Vásquez|3|2
+1457|Juan Pérez|0|4
+1685|Alejandro Rodríguez|10|6
+959|Lucas Pérez|8|6
+1042|Luciana González|9|4
+1157|Alejandro López|9|3
+723|Juan Muñoz|7|3
+1911|Andrés Pérez|4|10
+1616|Andrés Torres|5|9
+1975|Sofía Sánchez|2|2
+415|Camila Ruiz|5|9
+365|Sofía Rojas|6|7
+1690|Sofía González|8|10
+1826|Camila Ñáñez|9|4
+1115|Sebastián Torres|1|10
+18|Camila Pérez|1|1
+422|Luciana Díaz|6|6
+2061|Luciana Sánchez|0|10
+727|Martina Rodríguez|4|5
+1717|Juan Martínez|9|7
+1753|Sebastián Martínez|5|10
+1215|Óscar Pérez|2|4
+1113|Sofía Muñoz|8|7
+1370|Valentina Díaz|2|5
+1252|Martina Ñáñez|6|7
+256|Juan Ruiz|7|2
+2166|Andrés Ñáñez|4|5
+2070|Luciana Ruiz|5|6
+2098|Sebastián Pérez|4|1
+751|Íngrid Muñoz|9|3
+2133|Luciana Muñoz|10|4
+253|Juan Pérez|6|4
+46|Isabella González|7|0
+2171|Camila Martínez|1|8
+321|Daniel García|4|6
+912|Mateo Ruiz|0|1
+2183|Mateo López|9|0
+323|Alejandro López|2|2
+406|María José Torres|5|8
+1724|Íngrid Pérez|10|1
+419|María José Ruiz|0|2
+1427|María José Vásquez|1|9
+1195|Sebastián Ñáñez|4|1
+1990|Juan Muñoz|10|3
+150|Óscar López|5|10
+1521|Daniel Vásquez|8|0
+1768|Sebastián Rodríguez|5|5
+1617|Luciana Pérez|2|10
+2177|Isabella García|6|5
+2032|Íngrid Díaz|0|2
+2201|Alejandro Pérez|3|1
+1567|Alejandro García|3|5
+477|Alejandro García|0|6
+595|Camila Rodríguez|3|7
+993|Íngrid Díaz|9|2
+322|Íngrid Vásquez|8|6
+1251|Valentina García|0|4
+1531|Juan Vásquez|1|5
+977|Mateo Rodríguez|7|10
+1489|Íngrid Ñáñez|1|3
+983|Camila Fernández|2|4
+1144|Alejandro Rodríguez|10|5
+340|Luciana Díaz|3|5
+1372|Sebastián Vásquez|5|5
+1002|Alejandro Pérez|7|5
+649|Daniel Torres|9|6
+681|Mateo Rojas|10|6
+1827|Andrés Sánchez|1|5
+1334|Óscar Ñáñez|6|10
+2095|Óscar Rodríguez|3|9
+626|Luciana Martínez|6|0
+853|Óscar Ruiz|7|10
+1038|Martina Sánchez|10|3
+2017|Mateo Fernández|3|5
+1336|Martina Güiza|0|2
+2121|Andrés Muñoz|3|3
+2094|Óscar Ñáñez|0|2
+TEMA|Tema 1
+2070 2063 723 1242 1037 1492 1872 291
+854 2215 1726 152 617
+2088 364 121 1263 1200 1390 2101 1317 99
+648 421 1280 2054 159 1320
+216 1204 719
+1516 680 1742 536 1682 352 595
+1319
+2011 749 537 657 666 2071
+1842 1179 196 194 1090 1003 1507 416
+2184 76 1612 2069 813
+607 86 1379 775 1470 1542 2174 1460
+510 143 1659 2153 1327 1780 2010 31 961 228
+1520 532 2161 452
+1860 430 14 618 1366 1367 161 481 788
+2085
+871 1839 464 2114 119 1483 1430 1891 1943 1613
+1517 1080 2149
+1567 839 2013 1060 104 1656 1135 1508
+26 495 660 486 2150 376
+1776 1865 1039
+1441 963 929 1162 1528 1100
+1560 1325 37 1647
+1921
+732 1133 891 1684 459 1833 1252 1752 1466 380
+746 1296 1411 1072
+651 2077
+126 726 922 28 474 1708 836 816 1226
+323 794 1095 1984 619 702
+3 1807 1050 733 912 1717 949
+791 1594
+1898
+1512
+1719 2045 498 4 1172 125 453 467 800
+60 1680 1983 1474
+147 1497
+1240 1802 1650 429 584 670 1021
+1290 470 634 2125 2185 828 1304 68
+1053 1314
+512 1578 348 1187 1645 155 1069
+1177 971 485
+812 243 1350 42 2158 1425 950 517 7
+2198 1714 577 1214 1960 417
+1814 422 1529 654 108 1221 124 2095 748 1879
+1368 919 797 1478 847 19 554 107 1206
+2017 793 1741
+1706
+1255 238 2000 157 1988 1841 2061 1942 1772
+659 696 1297
+265 2136 2179 306 174 64 1339 1597 643
+1810 2080
+2182 368 1844 1248 591 266 1192
+558 744 483 1897 2152 2039 172 1797 1118 2040
+1357 231 1954 1423 219 1413 996
+390 171 880 1788 1945 856 82 2014 1723 688
+958 247 195 581 823 408 926 547
+383 863 1701 1174 1737 129 555 905
+684 1110 544 224 2194 303 1730 393 256 339
+109 391 79 1493 642 1727 1264
+312 325 2074 1895 841 570 1289 448 48
+1337
+407 720
+988 1837 965 1082
+1570 777 540 1181 280
+1509 2053 1990 1459 597 94
+1672 824 776 441 1193 1665
+1387 1120 1006 903 1629 893 1487
+738 1107 1429 1691 1369
+682 36
+1115 2110 627 1139 1928
+602 1771 330 761
+1681 1254 1113 986 1676 2147
+2196 857 737 1485 1790 514
+2162 321 1215 461 1892 1536
+1308 440 475 1654 1417 1952 396 17 1351
+140 994 716 488 2173 1374 1996 1852 675 1191
+100 1784 1186 1794 1065 2104 964 1323 1668
+589 1744 59
+1624
+1024 1677 957 601 1589 480 1778
+2178 96 1029 2102 388 1439 298
+1208
+1008 1364 98 1545 435 904 817 1442 463
+1880
+603 2027 377 551
+1569 572 2031 770 2066 1527 1194
+230
+1102 2142 1697 1201 1643 721 434
+455 1722 1953 1518
+1501 2023 1044 1142 1363 918 1027 1023 443 1451
+1121 1581
+1982 1253 66 1901 1985 2006 1759 154 1225
+2003 371 519 1268
+1241 801 2001
+1575 2099
+2094 2012 92 1978 715
+873
+1582 878 1760 1167 507 71 523
+111 764 248 1766 497
+1815 573 1710 1669 1239 562 566 784
+940 369 432 921 609 208
+TEMA|Tema 2
+1293 283 1889 1269 476 51 677 1184 1045 2177
+969
+447 808 658 279 1099 307 263 2091 739
+282 1458 1549 501 1551 1397 1303 202
+1386 74 337 2118 1935 615
+827 757 2155 11
+975 487 2093 413 683 482
+832 1893 686 1868 206
+1777 1145 837 1533 755 1150 973 1809
+814 211 1026 1607 70 362 1968 8
+33 10 1563 1616 633 1848 1644 135
+1349 1205 983 1653
+736 901 692
+1440 1084 1939 1088 1171 438 1359 295
+117 1344 1660 1937 989 1336 2020 1089 378
+1925 882 1586 1257 1558 1031
+87 496 592
+313 2033 1949 596
+1036 1067 49 1163
+626 270 386 1670 2138 2057 1396 711 1896 215
+1
+2078 2051 184 1603 1352
+439 1874 538 778 909 1591
+1835 743 1606
+2201 655 1980 628
+1009
+2172 2015 315 2105 477 1820 2134 1666 95
+2137
+1156 1064 1318 69
+796 1096 333 1642 1782 1246 529 866 1992 1136
+906 1936
+1800 1012 1457 91 285 782
+1103 1338 1420 2157 32 697 1648 2052 1511
+2187 1924 1583 1997 1748 548 72 1312 24
+210 341 1713
+1244
+1455 763 2207 1403 389 191
+556 1018 201 1375 1449
+1658 701
+130 511 1316 167
+1912 1739 1446 168 394 232 1576 998 1787
+262 623 1728 718 1506 662 1620 1523 1829
+153 2141 1546 1490 200 1408 1281 681
+2107 2192 1159 862 1134 1598 821 288
+314 518 1877 928 146 318
+860 933 806 844 974
+1915 1299 590 944 2203 102 1801 1774
+1401 907 1038
+299 779 2209 1231 80 1795 311 1196
+170 456 1315 1412 412
+795 2004 1168 384 2087 2202 1042 563 30 1428
+1057
+148 491 134 404 466
+399 521 177 1811 524 1238
+758 1699 428 1002 1906 1818 908 316 446
+851 165 1899 1220 637 1431 2022 1562
+1609 631 2146 1361
+2035 730 343 753 2082
+845 1236 1265 1531 1324 1621 1494 114 1114
+2175 1667 1415 725 1371
+1951
+112
+113
+1461 1087 1861
+1043 714 1173 712 598 645 189 1775 1365
+790 1870 1973 144 2068
+2166 1130 1335 1343 1063 884 373
+509 35 622
+604 1155 398 2195
+433 1515 355 329
+2108 1505 192 1541 1640 220 1393
+948 75 802 1073 1395 272 1311 530
+239
+2129 1000 819 1433 515 504 1923 332 578
+259 1931 527 1798 158 1573 1916 990 39 1572
+2030 541 1524 427 54 370 2002 580 225 1448
+931 1555 199 1305 1894
+2186
+1467 320 2046 1261 528 261 2133
+1301 1360 1553 995 1738 1662 1803
+1381 1846 1164 879 870 1751 1859 1587 374 2165
+1789 115
+810 955 1577 902 930 630 1675
+110 783 1157 151
+1822 226 1824 2047 2213 354 1047 772 1975 1634
+925 1422 972 1554 1330 678 397 1932 6
+915 1030 131 2211 960 2139
+1946 1212 1632 1013 163 522
+1584 2016 2056 822 1712 1679 610
+699 1165 2079 1085 533 636 2098 203 731 1885
+229 606 1826
+78
+1686 1614 1875
+661
+1749
+2019 867
+2025 150 1055 952 2043 1106 1213
+1152 197 1793 2128 846 160 1608 780 2121
+273 1743 1077 103
+2143 29 1689 575 1734 1510 2036
+TEMA|Tema 3
+1902 535
+120 442 759 25 267 1199
+694 1539 747 1917
+838 1282 1657 768 1116
+900 1076 63 2216 785
+1976 1070 1309 1300 41 1514 1480 852 706
+1453 1910 647 1229 695 1876 1747 1435
+740 872 1694 559 47 1126 571 1131 1190 2214
+81 209 1048 1329 2032 338 1756 531 1765 1733
+1623 1464
+700 2189 1911 249
+1571 1416 542 1711 1333 953 1224 1617 494
+462 1610 1169 1630 1016 1850 274 1049 67 1306
+978 881 246 1405 328 1890 1148
+664 1207 218 1061 2037 727 910 1438 981 1831
+436 1664 525 1543
+1783 1758
+460 1383 1532 834 1041 567 1209
+1950 1816 1964 885 1175 1040
+185 1498 1834 331 751 2126
+855 268
+2076 1093 705 56 2190 1525
+1178 2212 951
+1566 1863
+713 1753 632 946 752
+1535 1604 1180 999 1819
+1740 875 1410
+284 1112 1580 1995 1227 1258 1698
+765 1683 938 942 1468 1035
+1237 1182 23
+2151
+1828 1273 1243 405
+1779 2097 406 1079 304 553 260 1014
+1488 941 593 2168 2124 2199 1232 1111 2081 356
+1479 1933 853 663 503 1331 2170 985
+1930 550 1716 1189 227 2038 252 858
+1195 293 387
+137
+468 133 290 1561 616 811 1651 968 608 1400
+240 1345 859 1161 457 815
+644 742 1476 1443 73 1217 1154 767
+1957 2135 1503 1005
+1385 1622 1211 569 359 1736
+1298 204
+2160 1373 1696 1251
+1233
+914 1267 1619 90 1806 473
+629 1704 1326 1882 57 831
+77 178 257 2089 1262
+861 1028 492 2176
+2 586 679 1685 2100 1862 992
+1731 1463 454 1391 116
+888 1888 1250 1499
+1500 1228 786 1034 1764 1729 771 887 2067
+1940 188 122
+1108 234 1827 326 395 932 2065 1001 1432
+1674 1615 2206 656 1813 1843
+1406 385 2180
+774 1709 1128 1307 1785 552 214 818 409
+1552 717 1855 1823 2111 916 1958 62
+1963 1495 787 1972 254 55 1768
+1091 401 1986 65 1832 2144 1750 242 1071 1444
+1356 1310 1922 12 1941 1424 1649 1347 1845
+936 1284 1873 927
+2154 1153 842 1465 2049 1673 506 212
+1105 44 1746 897 1927 1502 1641 1017
+1127
+707 2120 366 1883
+895 1825 1857 1427 1223 1991 1585
+1322 1595 1010 350 46 2167 1770 301 425
+1559 1489 1799 1078 576 1544 2090
+1588 351 676 954 16 1202 403 1287 271
+830 976 1122 499 1185 877 1020 987
+1083
+1328 1636
+2103 865 1313 1821 1626 205 1384 997 84
+255 673 2044 1966 1286 2086 2117 340 638 27
+1445 1905 493 1763 1052
+105 1934 970 58 127 233
+1547
+911 625 309 1618 381 2092
+876 1904 1019 1475 365 1285 281 379
+979 722 1147 1537 2028 187
+2210 1276 890 353 431
+754 181 1097
+756 45 294
+1450 1481 1754 1849 1903 1707 594 465
+1513 1840 1266 1471
+1600 424 1869 849 123 400 546 1663 868
+690 222 1965
+704 693 635 156 2127
+565 947 653 13 781 674 1277 1792
+269
+848 1920 1646 278 357 1462 2169
+641 1149 2132 1886 1900 402
+5 97 484 1491 611
+1129 2171 920 2050 1409 345 913
+1245 322 190 138 1418 792 1341 1568 1702 1791
+1652 1101 1914 1022 898
+469 324 15 820 175 245 9
+TEMA|Tema 4
+1913 977 1887 1773 2119 1854 668 1426 472 561
+1851 217 223 741 2034 1956
+833 2122 1687
+894 2123 198
+1521 1633 1219 1755 1967
+1198
+1348 244 1961 1477 624 539 2064 2084 545 21
+164 221 310 1974 685 1725 53
+829 335 1627 142 605 2181 1918
+1046 180 1671 1098 1720 1721 1452
+1334 899 183 426 1144 613 826 2007 2083 2075
+251 18 38 1769 128
+1377 375 1141 1767 2058 892
+1291 410 258 1066 1703 923 85
+1230 874 61 1372 1176 1929 557
+1124 334 2116 162 513 534 1292 1761
+1075 508 1218 1125 1058 564 300
+1625 1015 2106 471 1140 1151 1421
+1247 943 1757
+182 327 287
+1519 993 1745 1496
+967 478 2060 2148 1358
+1203 1283
+665 2188 342 1437 1109
+173 296 1183 1994 367 1858 1170 1871 1866
+411
+803 1342 1969 186 1059 924
+1402 962 672 145 1279
+526 361 437
+843 2021 414 235 317
+917 1469 966 1947
+346
+1398 1210 277 2042 2096 392 689 1926 799
+1590 1094 959 1944 2217
+2145
+1054
+336 2008 1836
+1011 982 1370 1959
+1692 139 1272
+450 1993 418 1847
+984 1414 1353 1938 1805
+1294 106 691 649
+766 1867 449
+896 2163 1596 549 698
+2026 1678 883 1522 360 1249 136 179 250
+1812
+419 1830 1447 1602 1355 1117 1909 490 652 1881
+118 1718
+1919 286 646 1146 1948 1278
+612 20 1853 1137 2140 1086 2062 1104
+620 1160 83 667 729 2072 762 1004 2109
+193 600 734 728
+2041 1908 43 1955 347 423 889 1565
+1548 886
+585 22 1538 2073 1688 1998 1540 669 1436
+934
+1166 939 2048
+297 2164 40 825 1705 458 724
+1762 1838 1693 2131 363 344 2183 1032 1979
+1611 275 308 1235 132 289 1655 1999
+236 88 1690 253 1340
+169 710 588 1419 745 1971 1332 587
+1781 93 1388 2112 1592 166
+1074 807 1530 1056 2159 574 835
+614 451 639 2029 568 1275 1389
+1081 149 1631 687 50 579 1700 1526 34
+1637
+1864 319 349 1639 1472
+1574
+2024 89 1234
+2197 237 760 2005 445 1817 141 1068
+2115 444 850 516 773 2156
+1051 1557
+935 599 789 382 1260 2009 1556
+2130 864 650 1007 1259 479 1856 207 2208
+213 1695 1732 1062 735 1288 1724
+621 1970 1188 1599 1197 305 101 2204 1256 1635
+1456 2193 2055 2191 980 805
+1119 1473
+1593 1907 1808
+1605 1981 543 1878 1271 1962
+750
+869 500 1123 804
+769 956
+276 1158 2200 1796 703 1274 372
+2205 671
+1025
+415
+302 1346 2113 176
+1628
+1362 1378
+1216 582 1434 1504 1321 840 1638 709 292 1884
+2059 1354 1454 1534 1270 1376 1550 1132 640 1486
+708
+2018 489 420 1715 1407 1033 1143 1804 520 1092
+1579 1399 945 264
+1482 798 1404 1987 1564 1392 1302 1661 1394 1786
+1977 505 937 809 52 1138 560 1989
+502 1222 583 1484
+241 1382 358 1601 991 1295 1735 1380
