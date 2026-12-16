@@ -12,7 +12,7 @@ Análisis y Diseño de Algoritmos I (2026-2)
 
 **Código:** 202416541
 
-**Profesor:** ______________________
+**Profesor:** Jesús Alexander Aranda Bueno
 
 17 de diciembre de 2026
 
@@ -400,14 +400,14 @@ N no queda idéntico porque depende de tamaños aleatorios; por eso se compara t
 
 ## 8. Conclusiones
 
-> BORRADOR — revisar y reescribir con palabras propias
-
-1. Las mediciones confirman la teoría. La solución 1 crece como N² y la 2 como N log N, con pendientes de 2,08 y 1,11 mientras los datos caben en caché. Con 30 139 encuestados la diferencia es de 9,5 s contra 39 ms.
-2. La estructura de datos determina qué algoritmos son posibles. La búsqueda binaria y el heapsort necesitan acceso por índice; con una lista enlazada hay que recorrer.
-3. Para que una solución sea O(N log N), **todas** sus partes deben serlo. Cambiar solo el ordenamiento de la solución 1 la dejaría en O(N²) por las búsquedas.
-4. La complejidad asintótica no lo explica todo. El peor caso teórico del insertion sort tardó menos que el caso aleatorio por la localidad en memoria, aunque hizo el doble de comparaciones.
-5. Definir órdenes totales simplificó el proyecto: hizo que la salida fuera única y permitió comparar las soluciones byte a byte.
-6. *(Pendiente: qué aprendí, qué fue lo más difícil y qué haría distinto.)*
+1. Las mediciones confirman la teoría. La solución 1 crece como N² y la solución 2 como N log N, con pendientes de 2,08 y 1,11 mientras los datos caben en caché. Con 30 139 encuestados la diferencia es de 9,5 s contra 39 ms: la solución 2 es 243 veces más rápida.
+2. La estructura de datos determina qué algoritmos son posibles. La búsqueda binaria y el heapsort necesitan acceso por índice; con una lista enlazada no queda otra opción que recorrer.
+3. Para que una solución sea O(N log N), todas sus partes deben serlo. Cambiar solo el ordenamiento de la solución 1 la dejaría en O(N²) por las búsquedas lineales de la carga.
+4. La complejidad asintótica no lo explica todo. El peor caso teórico del insertion sort tardó menos que el caso aleatorio, aunque hizo el doble de comparaciones, porque recorre la memoria de forma más ordenada y aprovecha mejor la caché.
+5. Definir órdenes totales, con un desempate final en cada criterio, hizo que la salida fuera única. Eso permitió comparar las dos soluciones byte a byte y detectar errores con la prueba cruzada.
+6. Lo más difícil fue resolver el mismo problema de dos maneras realmente distintas, sin reutilizar estructuras entre una y otra y sin apoyarme en librerías. Vengo de la programación competitiva, donde lo normal es incluir `<bits/stdc++.h>` y tener a mano `sort`, `vector` o `priority_queue`; aquí tuve que implementar a mano la lista enlazada, el arreglo dinámico, el heapsort y la búsqueda binaria. Cuesta más trabajo, pero obliga a entender qué hace cada estructura por dentro y cuánto cuesta cada operación, que es justo lo que se analiza en el curso.
+7. Durante las pruebas apareció un error inesperado: un archivo de entrada con finales de línea de Windows (`\r\n`) fallaba, mientras que el mismo archivo con finales de línea de UNIX (`\n`) funcionaba bien, porque el `\r` quedaba pegado al último dato de cada línea. Se corrigió en el lector y quedó cubierto con el caso `06_formato_windows`. La lección es que un programa que lee archivos no puede asumir las convenciones de un solo sistema operativo.
+8. Como trabajo futuro, paralelizaría el procesamiento para aprovechar todos los núcleos del procesador. Los encuestados de cada pregunta y las preguntas de cada tema se pueden ordenar de forma independiente, y el ordenamiento global podría hacerse con un merge sort paralelo. Sin embargo, la paralelización divide el tiempo entre los núcleos, pero no cambia la complejidad: la solución 1 seguiría siendo O(N²). La mejora de fondo sigue siendo elegir bien la estructura y el algoritmo.
 
 ## Referencias
 
