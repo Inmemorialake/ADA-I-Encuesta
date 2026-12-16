@@ -26,8 +26,6 @@ N = número total de encuestados.
 │   ├── 02-especificacion.md   # FUENTE DE VERDAD: entrada, salida, órdenes, desempates
 │   ├── 03-diseno.md           # Diseño de ambas soluciones y análisis de complejidad
 │   ├── 04-pruebas-y-benchmarks.md
-│   ├── 05-informe-esqueleto.md
-│   ├── 06-guion-video.md
 │   └── decisiones-adicionales.md
 ├── src/
 │   ├── comun/                 # Modelo, comparadores, lector, formateo, temporizador
@@ -45,8 +43,7 @@ N = número total de encuestados.
 │   ├── referencia.py          # Implementación de referencia para las pruebas
 │   ├── lint.sh                # Verifica las reglas del proyecto
 │   ├── contar_comparaciones.cpp # Cuenta comparaciones (make contar)
-│   ├── informe_pdf.py         # Genera informe/informe.pdf
-│   └── empaquetar.sh          # Arma y verifica el .zip de entrega
+│   └── informe_pdf.py         # Genera informe/informe.pdf
 ├── resultados/                # CSV y gráficas de los benchmarks
 └── informe/                   # Fuente del informe y PDF final
 ```

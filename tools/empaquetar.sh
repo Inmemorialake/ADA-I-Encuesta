@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Genera GonzalezRosero.zip con los archivos versionados en git, menos la guía de
-# estudio. bin/, build/ y tests/generados/ quedan fuera porque git los ignora.
+# Genera GonzalezRosero.zip con los archivos versionados en git, menos el material
+# de trabajo (guía, esqueleto, guion y este script). bin/, build/ y tests/generados/ quedan fuera porque git los ignora.
 # Después descomprime el zip en una carpeta limpia y verifica que compile y pase las pruebas.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -19,7 +19,8 @@ grep -q "VIDEO: ____" Readme.txt && echo "AVISO: falta el enlace del video en Re
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 mkdir "$tmp/$nombre"
-git ls-files -z | grep -zvx 'docs/guia-sustentacion.md' | xargs -0 cp --parents -t "$tmp/$nombre"
+git ls-files -z | grep -zvxE \
+    'docs/(guia-sustentacion|05-informe-esqueleto|06-guion-video)\.md|tools/empaquetar\.sh' | xargs -0 cp --parents -t "$tmp/$nombre"
 rm -f "$zip_final"
 (cd "$tmp" && zip -qr "$zip_final" "$nombre")
 

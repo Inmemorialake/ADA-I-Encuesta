@@ -137,7 +137,6 @@ tools/
   contar_comparaciones.cpp   cuenta las comparaciones de cada ordenamiento
   graficar.py                hace las gráficas
   informe_pdf.py             genera el PDF del informe
-  empaquetar.sh              genera el archivo de entrega
 
 resultados/
   casos.csv, e1.csv, e2.csv, e3.csv, e4.csv, comparaciones.csv   mediciones
@@ -151,6 +150,4 @@ docs/
   02-especificacion.md          comportamiento exacto de las soluciones
   03-diseno.md                  diseño y análisis de complejidad
   04-pruebas-y-benchmarks.md    plan de pruebas y mediciones
-  05-informe-esqueleto.md       estructura del informe
-  06-guion-video.md             guion del video
   decisiones-adicionales.md     decisiones tomadas durante la implementación

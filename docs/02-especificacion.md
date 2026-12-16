@@ -1,6 +1,6 @@
 # 02 — Especificación (fuente de verdad)
 
-Este documento define el comportamiento exacto de **ambas** soluciones. Las dos deben producir una salida **idéntica byte a byte** para la misma entrada. Las decisiones que el enunciado no fija están marcadas con **[Decisión]** y hay que justificarlas en el informe.
+Este documento define el comportamiento exacto de **ambas** soluciones. Las dos deben producir una salida **idéntica byte a byte** para la misma entrada. Las decisiones que el enunciado no fija están marcadas con **[Decisión]**.
 
 ## 1. Formato de entrada
 

@@ -12,7 +12,7 @@
 | `05_extremos` | Todo en 0, todo en 10, n_q = Nmin y n_q = Nmax |
 | `err_*.txt` | Un archivo por cada validación de 02 §6; se espera código de salida 2 |
 
-Los casos 01 a 05 se escriben **a mano y se verifican a mano**, y su `.out` se calcula antes de correr el código. Esos cálculos sirven también para el informe y el video.
+Las salidas esperadas de los casos 01 a 05 se calculan a partir de la especificación, antes de correr el código.
 
 **Prueba cruzada:** `tools/comparar.sh` genera unas 200 instancias aleatorias pequeñas con semillas distintas y verifica que `sol1` y `sol2` produzcan exactamente la misma salida. Como las soluciones son independientes, es muy improbable que fallen igual.
 
@@ -33,7 +33,7 @@ python3 tools/generar.py --K 20 --M 10 --nmin 5 --nmax 50 --semilla 42 \
 
 ## 3. Metodología de medición
 
-- Compilar con `-O2`. Usar la misma máquina para todo y anotar CPU, RAM, sistema operativo y versión de `g++` en el informe.
+- Compilar con `-O2`. Usar la misma máquina para todo y anotar CPU, RAM, sistema operativo y versión de `g++`.
 - Ejecutar `--bench --quiet`. Se toman **5 repeticiones por instancia** y se reporta la **mediana**.
 - `tools/benchmark.py` escribe `resultados/<experimento>.csv` con las columnas `sol, N, K, M, nmin, nmax, semilla, carga_ms, orden_ms, consultas_ms, total_ms`.
 - Si la solución 1 tarda más de 30 s en un tamaño, se corta su serie ahí. Eso también es un resultado: se reporta como tal.
